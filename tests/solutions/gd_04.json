@@ -1,0 +1,271 @@
+{
+ "room": "gd_04",
+ "shapeHash": "f0f7e3f229cbca16",
+ "by": "tools/solve.mjs",
+ "proofs": [
+  {
+   "spawn": "default",
+   "at": [
+    11,
+    12
+   ],
+   "relics": [],
+   "flags": [],
+   "actions": "e e e e e e e e e e n n w s w n n n e",
+   "stats": {
+    "actions": 19,
+    "pushes": 1,
+    "shots": 0,
+    "longestShot": 0,
+    "time": 5.05
+   },
+   "states": 34,
+   "slow15": true
+  },
+  {
+   "spawn": "default",
+   "at": [
+    11,
+    12
+   ],
+   "relics": [
+    "kindle",
+    "windstep",
+    "prism"
+   ],
+   "flags": [],
+   "actions": "e e e e e e e e e e n n w s w n n n e",
+   "stats": {
+    "actions": 19,
+    "pushes": 1,
+    "shots": 0,
+    "longestShot": 0,
+    "time": 5.05
+   },
+   "states": 34,
+   "slow15": true
+  },
+  {
+   "spawn": "n",
+   "at": [
+    12,
+    2
+   ],
+   "relics": [],
+   "flags": [],
+   "actions": "s",
+   "stats": {
+    "actions": 1,
+    "pushes": 0,
+    "shots": 0,
+    "longestShot": 0,
+    "time": 0.25
+   },
+   "states": 2,
+   "slow15": true
+  },
+  {
+   "spawn": "n",
+   "at": [
+    12,
+    2
+   ],
+   "relics": [
+    "kindle",
+    "windstep",
+    "prism"
+   ],
+   "flags": [],
+   "actions": "s",
+   "stats": {
+    "actions": 1,
+    "pushes": 0,
+    "shots": 0,
+    "longestShot": 0,
+    "time": 0.25
+   },
+   "states": 2,
+   "slow15": true
+  }
+ ],
+ "exits": [
+  {
+   "from": "spawn:default",
+   "base": null,
+   "to": "gd_03",
+   "at": [
+    11,
+    13
+   ],
+   "actions": "s"
+  },
+  {
+   "from": "spawn:default",
+   "base": null,
+   "to": "gd_05",
+   "at": [
+    12,
+    0
+   ],
+   "actions": "w w w w w w n n w s w n n n e n n n"
+  },
+  {
+   "from": "spawn:n",
+   "base": null,
+   "to": "gd_03",
+   "at": [
+    11,
+    13
+   ],
+   "actions": "s e s s w w w w w w w w w s"
+  },
+  {
+   "from": "spawn:n",
+   "base": null,
+   "to": "gd_05",
+   "at": [
+    12,
+    0
+   ],
+   "actions": "n n"
+  },
+  {
+   "from": "proof:default||",
+   "base": {
+    "spawn": "default",
+    "relics": [],
+    "flags": []
+   },
+   "to": "gd_03",
+   "at": [
+    11,
+    13
+   ],
+   "actions": "R s"
+  },
+  {
+   "from": "proof:default||",
+   "base": {
+    "spawn": "default",
+    "relics": [],
+    "flags": []
+   },
+   "to": "gd_05",
+   "at": [
+    12,
+    0
+   ],
+   "actions": "n n n"
+  },
+  {
+   "from": "proof:default|kindle+windstep+prism|",
+   "base": {
+    "spawn": "default",
+    "relics": [
+     "kindle",
+     "windstep",
+     "prism"
+    ],
+    "flags": []
+   },
+   "to": "gd_03",
+   "at": [
+    11,
+    13
+   ],
+   "actions": "R s"
+  },
+  {
+   "from": "proof:default|kindle+windstep+prism|",
+   "base": {
+    "spawn": "default",
+    "relics": [
+     "kindle",
+     "windstep",
+     "prism"
+    ],
+    "flags": []
+   },
+   "to": "gd_05",
+   "at": [
+    12,
+    0
+   ],
+   "actions": "n n n"
+  },
+  {
+   "from": "proof:n||",
+   "base": {
+    "spawn": "n",
+    "relics": [],
+    "flags": []
+   },
+   "to": "gd_03",
+   "at": [
+    11,
+    13
+   ],
+   "actions": "e s s w w w w w w w w w s"
+  },
+  {
+   "from": "proof:n||",
+   "base": {
+    "spawn": "n",
+    "relics": [],
+    "flags": []
+   },
+   "to": "gd_05",
+   "at": [
+    12,
+    0
+   ],
+   "actions": "n n n"
+  },
+  {
+   "from": "proof:n|kindle+windstep+prism|",
+   "base": {
+    "spawn": "n",
+    "relics": [
+     "kindle",
+     "windstep",
+     "prism"
+    ],
+    "flags": []
+   },
+   "to": "gd_03",
+   "at": [
+    11,
+    13
+   ],
+   "actions": "e s s w w w w w w w w w s"
+  },
+  {
+   "from": "proof:n|kindle+windstep+prism|",
+   "base": {
+    "spawn": "n",
+    "relics": [
+     "kindle",
+     "windstep",
+     "prism"
+    ],
+    "flags": []
+   },
+   "to": "gd_05",
+   "at": [
+    12,
+    0
+   ],
+   "actions": "n n n"
+  }
+ ],
+ "unstable": {
+  "method": "no emitter: no signal loop possible; entry and proof states checked",
+  "states": 72,
+  "found": 0
+ },
+ "quality": {
+  "blocks": 1,
+  "pushes": 1,
+  "longestShot": 0
+ }
+}

@@ -1,0 +1,48 @@
+# The dependency audit on GitHub: npm audit over the whole installed tree (the development tools; the game has no
+# runtime packages), through the audit check of tools/lint.mjs, which fails at high or above and lists every advisory.
+#
+# It is a workflow of its own, apart from the test gate (gate.yml), because it asks the npm registry: the registry's
+# answer for the same commit changes as advisories are published, and the gate stays offline so that the same commit
+# always gives the same result. It runs on every push and pull request, and every Monday, so an advisory published
+# after a commit landed is still seen. Run it by hand with: npm test -- --only lint --audit
+#
+# Security, as in gate.yml: a read-only token, no secret, no kept credentials, and actions pinned to full commit ids.
+name: Dependency audit
+
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: '23 5 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  audit:
+    name: npm audit (high or above fails)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Check out the commit
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      # The exact versions in package-lock.json, with install scripts off (.npmrc).
+      - name: Install the pinned development tools
+        run: npm ci
+
+      - name: Audit the installed tree
+        run: node tools/lint.mjs --only audit --enforce audit

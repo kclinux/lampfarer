@@ -1,0 +1,13 @@
+{
+  // markdownlint defaults (https://github.com/DavidAnson/markdownlint/blob/main/doc/Rules.md), with the
+  // prose line-length rule and the table column style rule off: prose lines are long and tables are written
+  // compact (docs/STANDARDS.md 7). Everything else stays on.
+  "config": {
+    "default": true,
+    "MD013": false,
+    "MD060": false,
+  },
+  // The gate checks the tree that ships: the Markdown at the root and in the folders below. Every other folder of a
+  // checkout (installed packages, build output, released builds) is not part of the code base.
+  "globs": ["*.md", "{src,tools,tests,types,docs,assets}/**/*.md"],
+}

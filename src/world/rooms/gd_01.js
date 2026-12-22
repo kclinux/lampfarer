@@ -1,0 +1,46 @@
+// Glimmerdeep 1: FIGHT (teach). The cave mouth. Bats teach shooting at erratic fliers; one
+// frostcaster on the far bank teaches closing distance; the ice floor in the middle slides.
+// Secret: a moth on a ledge across three pit tiles (Windstep, learned two rooms on).
+export default {
+  id: 'gd_01',
+  name: 'The Glimmer Gate',
+  region: 'glimmerdeep',
+  w: 30,
+  h: 16,
+  layout: [
+    '##############..##############',
+    '#TTTTTTTTTTTTT..TTTTTTTTTTTTT#',
+    '#TTTT,,,......,,......,,,TTTT#',
+    '#..ooo.....T..........T...TTT#',
+    '#x.ooo......iiiii...........T#',
+    '#..ooo....iiiiiiiii.....n...T#',
+    '#TTTTT...iiiiiiiiiii........T#',
+    '#T.......iiiiTiiiiii...T....T#',
+    '#T..n....iiiiiiiiiii........T#',
+    '#T.......,iiiiiiiii,.....p..T#',
+    '#T...T....,,iiiii,,.........T#',
+    '#T........,,.....,,....T....T#',
+    '#TT...p.................,,..T#',
+    '#TTTTT......,,..,,.....TTTTTT#',
+    '#TTTTTTTTTTTT..TTTTTTTTTTTTTT#',
+    '#############..###############',
+  ],
+  legend: {
+    n: { tile: 'floor', obj: { type: 'node', kind: 'glass' } },
+  },
+  objects: [
+    { type: 'exit', x: 13, y: 15, w: 2, h: 1, to: 'hg_02', spawn: 'n' },
+    { type: 'exit', x: 14, y: 0, w: 2, h: 1, to: 'gd_02', spawn: 's' },
+    { type: 'moth', x: 1, y: 4, id: 'moth_gd_3' },
+    { type: 'tablet', x: 20, y: 3, codex: 'tab_gd_1' },
+    { type: 'sign', x: 9, y: 12, text: 'The Glimmerdeep. Mind the ice: what slides, slides until it stops.' },
+    { type: 'enemy', kind: 'bat', x: 14, y: 3 },
+    { type: 'enemy', kind: 'bat', x: 22, y: 8 },
+    { type: 'enemy', kind: 'bat', x: 7, y: 10 },
+    { type: 'enemy', kind: 'frostcaster', x: 25, y: 3 },
+  ],
+  spawns: { default: [13, 14], s: [13, 14], n: [14, 1] },
+  props: { dark: 0.45, music: 'glimmerdeep', ambience: 'cave', weather: 'snow' },
+  onEnter: null,
+  map: [0, 6],
+};

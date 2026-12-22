@@ -1,0 +1,150 @@
+{
+ "room": "zz_wo_fire",
+ "shapeHash": "b7933169f8e36a2d",
+ "by": "tools/solve.mjs",
+ "proofs": [
+  {
+   "spawn": "default",
+   "at": [
+    11,
+    1
+   ],
+   "relics": [
+    "kindle"
+   ],
+   "flags": [],
+   "actions": "s Se n e e e e s Se n w w w w w w w w w w Ss s s s s s s s s s Se n n n n n n n e e e n e",
+   "stats": {
+    "actions": 43,
+    "pushes": 0,
+    "shots": 4,
+    "longestShot": 7,
+    "time": 11.15
+   },
+   "states": 55,
+   "slow15": true
+  },
+  {
+   "spawn": "default",
+   "at": [
+    11,
+    1
+   ],
+   "relics": [
+    "kindle",
+    "windstep",
+    "prism"
+   ],
+   "flags": [],
+   "actions": "s Se n e e e e s Se n w w w w w w w w w w Ss s s s s s s s s s Se n n n n n n n e e e n e",
+   "stats": {
+    "actions": 43,
+    "pushes": 0,
+    "shots": 4,
+    "longestShot": 7,
+    "time": 11.15
+   },
+   "states": 55,
+   "slow15": true
+  }
+ ],
+ "exits": [
+  {
+   "from": "spawn:default",
+   "base": null,
+   "to": "zz_wo_lab",
+   "at": [
+    11,
+    0
+   ],
+   "actions": "n"
+  },
+  {
+   "from": "proof:default|kindle|",
+   "base": {
+    "spawn": "default",
+    "relics": [
+     "kindle"
+    ],
+    "flags": []
+   },
+   "to": "zz_wo_lab",
+   "at": [
+    11,
+    0
+   ],
+   "actions": "n e e n"
+  },
+  {
+   "from": "proof:default|kindle+windstep+prism|",
+   "base": {
+    "spawn": "default",
+    "relics": [
+     "kindle",
+     "windstep",
+     "prism"
+    ],
+    "flags": []
+   },
+   "to": "zz_wo_lab",
+   "at": [
+    11,
+    0
+   ],
+   "actions": "n e e n"
+  }
+ ],
+ "unstable": {
+  "method": "no emitter: no signal loop possible; entry and proof states checked",
+  "states": 110,
+  "found": 0
+ },
+ "quality": {
+  "blocks": 1,
+  "pushes": 0,
+  "longestShot": 7
+ },
+ "freeAim": [
+  {
+   "relics": [],
+   "grid": {
+    "ok": false,
+    "reason": "exhausted"
+   },
+   "free": {
+    "ok": false,
+    "aims": []
+   }
+  },
+  {
+   "relics": [
+    "kindle"
+   ],
+   "grid": {
+    "ok": true,
+    "moves": 5
+   },
+   "free": {
+    "ok": true,
+    "moves": 5,
+    "aims": []
+   }
+  },
+  {
+   "relics": [
+    "kindle",
+    "windstep",
+    "prism"
+   ],
+   "grid": {
+    "ok": true,
+    "moves": 5
+   },
+   "free": {
+    "ok": true,
+    "moves": 5,
+    "aims": []
+   }
+  }
+ ]
+}

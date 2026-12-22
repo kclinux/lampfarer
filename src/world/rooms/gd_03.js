@@ -1,0 +1,55 @@
+// Glimmerdeep 3: FIGHT (test) + a small TEACH for crystal switches. Shardbacks (shoot them
+// from behind), bats and a frostcaster in a pillared gallery. Bounty b_gd_3 asks to clear it
+// without being hit. A crystal switch above two pits is out of reach: shoot it to open the
+// gate to a nook with a chest and a moth. East: a ledge across three pits leads to the Sunken
+// Stair. Its door opens once gd_06 is solved: a shortcut back, not a way round that puzzle.
+export default {
+  id: 'gd_03',
+  name: 'The Shard Gallery',
+  region: 'glimmerdeep',
+  w: 30,
+  h: 18,
+  layout: [
+    '##############..##############',
+    '#TTTTTTTTTTTTT..TTTTTTTTTTTTT#',
+    '#CxTTTTTsTTTT.............TTT#',
+    '#...TTTooo...................#',
+    '#TgT...ooo...................#',
+    '#.....T.......,,.............#',
+    '#..T......,,.......T.........#',
+    '#.........,,,..........oooTTT#',
+    '#....n........T........ooo...#',
+    '#..........T...........ooo..D.',
+    '#.....T.......,,.......ooo..D.',
+    '#........,,,.....T.....ooo...#',
+    '#..p..........,,.......oooTTT#',
+    '#....T.....T........p........#',
+    '#..,,.........T....,,.....n..#',
+    '#TT........................TT#',
+    '#TTTTTTTTTTTTT..TTTTTTTTTTTTT#',
+    '##############..##############',
+  ],
+  legend: {
+    n: { tile: 'floor', obj: { type: 'node', kind: 'glass' } },
+    s: { tile: 'floor', obj: { type: 'switch', group: 'C', mode: 'toggle' } },
+    g: { tile: 'floor', obj: { type: 'gate', group: 'C' } },
+    D: { tile: 'floor', obj: { type: 'door', lock: 'flag:gd_06.solved', latch: true } },
+  },
+  objects: [
+    { type: 'exit', x: 14, y: 17, w: 2, h: 1, to: 'gd_02', spawn: 'n' },
+    { type: 'exit', x: 14, y: 0, w: 2, h: 1, to: 'gd_04', spawn: 's' },
+    { type: 'exit', x: 29, y: 9, w: 1, h: 2, to: 'gd_06', spawn: 'e' },
+    { type: 'chest', x: 1, y: 2, loot: { heart: 1, glim: 25 } },
+    { type: 'moth', x: 2, y: 2, id: 'moth_gd_1' },
+    { type: 'enemy', kind: 'shardback', x: 12, y: 9 },
+    { type: 'enemy', kind: 'shardback', x: 20, y: 6 },
+    { type: 'enemy', kind: 'bat', x: 8, y: 7 },
+    { type: 'enemy', kind: 'bat', x: 17, y: 12 },
+    { type: 'enemy', kind: 'bat', x: 21, y: 10 },
+    { type: 'enemy', kind: 'frostcaster', x: 6, y: 12 },
+  ],
+  spawns: { default: [14, 16], s: [14, 16], n: [14, 1], e: [27, 9] },
+  props: { dark: 0.5, music: 'glimmerdeep', ambience: 'cave', weather: 'snow' },
+  onEnter: null,
+  map: [0, 4],
+};

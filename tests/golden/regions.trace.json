@@ -1,0 +1,572 @@
+{
+ "scenario": "regions",
+ "about": "the first room of each of the five regions, with all relics, and a walk in each",
+ "every": 60,
+ "checkpoints": [
+  {"frame":60,"label":"","changed":{"camera":"c5a44c6e","cutscene":"2f7175ab","enemies":"741638a5","g.codex":"741638a5","g.difficulty":"cf086a2b","g.flags":"990ef53e","g.gear":"a3726eed","g.hero":"34b81108","g.hubVisits":"350ca8af","g.kindlings":"352de87d","g.meta":"e46a8438","g.moths":"741638a5","g.pos":"f9fc7d39","g.quests":"4868faaa","g.relics":"32bb028d","g.res":"88a694df","g.respawn":"f9fc7d39","g.ring":"10abb1ec","g.rngSeed":"300ca0d0","g.rooms":"741638a5","g.slot":"350ca8af","g.tally":"4fa77e54","g.v":"340ca71c","g.waystones":"741638a5","hero":"7b4781fe","neutrals":"741638a5","rev":"320ca3f6","rng":"d97e888b","sound":"b9b26675","view.boss":"77074ba4","view.cutscene":"77074ba4","view.dialogue":"809e7ea8","view.enemies":"741638a5","view.flags":"990ef53e","view.frame":"15e8e23b","view.gear":"a3726eed","view.hero":"bebcc1b3","view.input":"95933851","view.kindlings":"352de87d","view.manual":"4db211e5","view.mode":"7b473a28","view.projectiles":"350ca8af","view.pz":"1b5b5db7","view.quests":"3bcbb1c1","view.relics":"32bb028d","view.res":"88a694df","view.ring":"93efd7f7","view.room":"be6cc16a","view.scene":"056a32b3","view.telegraphs":"350ca8af","view.ui":"454a520e"}},
+  {"frame":90,"label":"hg_01","changed":{"view.frame":"0bfe98cc"}},
+  {"frame":120,"label":"","changed":{"view.frame":"733864ae"}},
+  {"frame":180,"label":"","changed":{"view.frame":"f71f9c94"}},
+  {"frame":240,"label":"","changed":{"view.frame":"2bdd6db9"}},
+  {"frame":300,"label":"","changed":{"view.frame":"454ff132"}},
+  {"frame":360,"label":"","changed":{"view.frame":"d1554ac4"}},
+  {"frame":420,"label":"","changed":{"view.frame":"9e2b78c9"}},
+  {"frame":480,"label":"","changed":{"view.frame":"1a4440e3"}},
+  {"frame":540,"label":"","changed":{"view.frame":"c3a28c54"}},
+  {"frame":600,"label":"","changed":{"view.frame":"889bd751"}},
+  {"frame":660,"label":"","changed":{"view.frame":"8caae827"}},
+  {"frame":720,"label":"","changed":{"view.frame":"1cc2def4"}},
+  {"frame":780,"label":"","changed":{"view.frame":"98dba70e"}},
+  {"frame":840,"label":"","changed":{"view.frame":"c59585bb"}},
+  {"frame":900,"label":"","changed":{"view.frame":"ddcad4b4"}},
+  {"frame":960,"label":"","changed":{"view.frame":"51c57b22"}},
+  {"frame":960,"label":"hg_01 walked","changed":{}},
+  {"frame":1020,"label":"","changed":{"camera":"4d39017e","enemies":"1bd67df6","g.codex":"5e9b144e","g.flags":"e642731a","g.pos":"24d96bfd","g.quests":"d956f3ab","hero":"15466e3f","rev":"1aeb28b1","rng":"55c2c8fc","sound":"e61ae0a9","view.enemies":"2069cdec","view.flags":"e642731a","view.frame":"8e9cf1f6","view.hero":"0a164d51","view.pz":"37cab057","view.quests":"fb3cf6b0","view.room":"30df687d","view.ui":"deb0b776"}},
+  {"frame":1050,"label":"tw_01","changed":{"view.frame":"90902929"}},
+  {"frame":1080,"label":"","changed":{"view.frame":"12ab394c"}},
+  {"frame":1140,"label":"","changed":{"view.frame":"0925474b"}},
+  {"frame":1200,"label":"","changed":{"view.frame":"ffc664ba","view.ui":"c67615e4"}},
+  {"frame":1260,"label":"","changed":{"view.frame":"6bcb8bec"}},
+  {"frame":1320,"label":"","changed":{"view.frame":"ea62f217"}},
+  {"frame":1380,"label":"","changed":{"view.frame":"6e4a29fd"}},
+  {"frame":1440,"label":"","changed":{"view.frame":"5e18cd7c"}},
+  {"frame":1500,"label":"","changed":{"view.frame":"45e37e83"}},
+  {"frame":1560,"label":"","changed":{"view.frame":"d1e8d815"}},
+  {"frame":1620,"label":"","changed":{"view.frame":"b876549c"}},
+  {"frame":1680,"label":"","changed":{"view.frame":"b46743c6"}},
+  {"frame":1740,"label":"","changed":{"view.frame":"3acd19bd"}},
+  {"frame":1800,"label":"","changed":{"view.frame":"aac3962c"}},
+  {"frame":1860,"label":"","changed":{"view.frame":"3ebe6efa"}},
+  {"frame":1920,"label":"","changed":{"view.frame":"9d55a2c5"}},
+  {"frame":1920,"label":"tw_01 walked","changed":{}},
+  {"frame":1980,"label":"","changed":{"camera":"76275760","enemies":"d6b31f9a","g.codex":"741638a5","g.flags":"cfb91b40","g.pos":"b613cb67","g.quests":"0d31904f","hero":"fee9058f","rev":"8bf29659","rng":"4acfb795","sound":"63171612","view.enemies":"28654cda","view.flags":"cfb91b40","view.frame":"19475b6f","view.hero":"5f7b4617","view.pz":"3917bbd9","view.quests":"6c3460c8","view.room":"f6c9a80f","view.ui":"50011f30"}},
+  {"frame":2010,"label":"gd_01","changed":{"view.frame":"cc2c588e"}},
+  {"frame":2040,"label":"","changed":{"view.frame":"3a24b6f3"}},
+  {"frame":2100,"label":"","changed":{"view.frame":"53973a6c"}},
+  {"frame":2160,"label":"","changed":{"view.frame":"e792133a","view.ui":"c67615e4"}},
+  {"frame":2220,"label":"","changed":{"view.frame":"1c4fe45f"}},
+  {"frame":2280,"label":"","changed":{"view.frame":"205ef535"}},
+  {"frame":2340,"label":"","changed":{"view.frame":"29bdd7c6"}},
+  {"frame":2400,"label":"","changed":{"view.frame":"96936eab"}},
+  {"frame":2460,"label":"","changed":{"view.frame":"2298c83d"}},
+  {"frame":2520,"label":"","changed":{"view.frame":"a4016212"}},
+  {"frame":2580,"label":"","changed":{"view.frame":"a81072e8"}},
+  {"frame":2640,"label":"","changed":{"view.frame":"6d09bde5"}},
+  {"frame":2700,"label":"","changed":{"view.frame":"7668a076"}},
+  {"frame":2760,"label":"","changed":{"view.frame":"72598fa0"}},
+  {"frame":2820,"label":"","changed":{"view.frame":"bdfd7b9d"}},
+  {"frame":2880,"label":"","changed":{"view.frame":"3a1643b7"}},
+  {"frame":2880,"label":"gd_01 walked","changed":{}},
+  {"frame":2940,"label":"","changed":{"camera":"19a71b36","enemies":"be72d1d3","g.flags":"729bc4fa","g.pos":"d7b770e9","g.quests":"6e85110f","hero":"563e8142","rev":"8cf05955","rng":"68931b44","sound":"c3ebdad3","view.enemies":"a74c30dd","view.flags":"729bc4fa","view.frame":"33618560","view.hero":"8131db3f","view.pz":"2c044b98","view.quests":"95020880","view.room":"ffadaf7d","view.ui":"50011f30"}},
+  {"frame":2970,"label":"cf_01","changed":{"view.frame":"c56926fb"}},
+  {"frame":3000,"label":"","changed":{"view.frame":"1ed86626"}},
+  {"frame":3060,"label":"","changed":{"view.frame":"9aca1ed0"}},
+  {"frame":3120,"label":"","changed":{"view.frame":"0ab22803","view.ui":"c67615e4"}},
+  {"frame":3180,"label":"","changed":{"view.frame":"8e995fe9"}},
+  {"frame":3240,"label":"","changed":{"view.frame":"d9b3b5d4"}},
+  {"frame":3300,"label":"","changed":{"view.frame":"c041325b"}},
+  {"frame":3360,"label":"","changed":{"view.frame":"4c468bed"}},
+  {"frame":3420,"label":"","changed":{"view.frame":"4f5c8aa0"}},
+  {"frame":3480,"label":"","changed":{"view.frame":"eb75851a"}},
+  {"frame":3540,"label":"","changed":{"view.frame":"41ee9739"}},
+  {"frame":3600,"label":"","changed":{"view.frame":"7d44fe1c"}},
+  {"frame":3660,"label":"","changed":{"view.frame":"113fd6ea"}},
+  {"frame":3720,"label":"","changed":{"view.frame":"6fd70ab5"}},
+  {"frame":3780,"label":"","changed":{"view.frame":"6bc7f9df"}},
+  {"frame":3840,"label":"","changed":{"view.frame":"1ef2955a"}},
+  {"frame":3840,"label":"cf_01 walked","changed":{}},
+  {"frame":3900,"label":"","changed":{"camera":"f25069ac","enemies":"741638a5","g.flags":"9cfcc3b6","g.pos":"e0d1a2a1","g.quests":"4868faaa","hero":"d44edab6","rev":"87e38583","rng":"6bc74cad","sound":"45041f6e","view.enemies":"741638a5","view.flags":"9cfcc3b6","view.frame":"75449809","view.hero":"cd01fc0e","view.pz":"122f0ef3","view.quests":"3bcbb1c1","view.room":"c61b7cd2","view.ui":"50011f30"}},
+  {"frame":3930,"label":"ho_01","changed":{"view.frame":"7b46e012"}},
+  {"frame":3960,"label":"","changed":{"view.frame":"f952df5f"}},
+  {"frame":4020,"label":"","changed":{"view.frame":"40a33123"}},
+  {"frame":4080,"label":"","changed":{"view.frame":"c48a6909","view.ui":"c67615e4"}},
+  {"frame":4140,"label":"","changed":{"view.frame":"ddfcec82"}},
+  {"frame":4200,"label":"","changed":{"view.frame":"f76f6ffb"}},
+  {"frame":4260,"label":"","changed":{"view.frame":"0374000d"}},
+  {"frame":4320,"label":"","changed":{"view.frame":"839f6562"}},
+  {"frame":4380,"label":"","changed":{"view.frame":"87ae7638"}},
+  {"frame":4440,"label":"","changed":{"view.frame":"77dfa059"}},
+  {"frame":4500,"label":"","changed":{"view.frame":"915223d2"}},
+  {"frame":4560,"label":"","changed":{"view.frame":"9d56b3e4"}},
+  {"frame":4620,"label":"","changed":{"view.frame":"a7054855"}},
+  {"frame":4680,"label":"","changed":{"view.frame":"a2f6377f"}},
+  {"frame":4740,"label":"","changed":{"view.frame":"bb2b8678"}},
+  {"frame":4800,"label":"","changed":{"view.frame":"2c720c29"}},
+  {"frame":4800,"label":"ho_01 walked","changed":{}},
+  {"frame":4800,"label":"end","changed":{}}
+ ],
+ "errors": [],
+ "final": {
+  "camera": {
+   "busy": false,
+   "rot": 0,
+   "sx": 480,
+   "sy": 280,
+   "trauma": 0,
+   "x": 480,
+   "y": 280,
+   "zoom": 1
+  },
+  "cutscene": {
+   "active": null,
+   "actors": [],
+   "caption": null,
+   "hold": 0,
+   "panel": null,
+   "queued": 0,
+   "step": -1,
+   "steps": 0,
+   "sub": null,
+   "title": null
+  },
+  "enemies": [],
+  "g": {
+   "codex": [],
+   "difficulty": "adventure",
+   "flags": [
+    "has.kindle",
+    "has.prism",
+    "has.windstep",
+    "visited.ho_01"
+   ],
+   "gear": {
+    "focus": 1,
+    "greaves": 1,
+    "lantern": 1,
+    "mantle": 1
+   },
+   "hero": {
+    "aether": 100,
+    "attrs": {
+     "focus": 1,
+     "luck": 3,
+     "might": 3,
+     "swift": 3,
+     "vigor": 2
+    },
+    "boon": "kindled_heart",
+    "cls": "gladewatch",
+    "hearts": 0,
+    "hp": 1000000000,
+    "level": 6,
+    "look": {
+     "cloak": 0,
+     "hair": 0,
+     "skin": 0,
+     "style": 0
+    },
+    "name": "Warden",
+    "points": 4,
+    "talents": [],
+    "xp": 0
+   },
+   "hubVisits": 0,
+   "kindlings": {
+    "cinder": false,
+    "glass": false,
+    "root": false
+   },
+   "meta": {
+    "build": "",
+    "kind": "auto",
+    "savedAt": 0
+   },
+   "moths": [],
+   "pos": {
+    "room": "ho_01",
+    "spawn": "default"
+   },
+   "quests": [
+    [
+     "q_dark_lantern",
+     {
+      "n": 0,
+      "s": 1,
+      "step": 0
+     }
+    ]
+   ],
+   "relics": {
+    "kindle": true,
+    "prism": true,
+    "windstep": true
+   },
+   "res": {
+    "core": 0,
+    "glass": 0,
+    "glim": 0,
+    "keys": {
+     "cinderforge": 0,
+     "glimmerdeep": 0,
+     "hearthglade": 0,
+     "hollow": 0,
+     "thornwood": 0
+    },
+    "ore": 0,
+    "resin": 0
+   },
+   "respawn": {
+    "room": "hg_01",
+    "spawn": "default"
+   },
+   "ring": {
+    "best": 0,
+    "wins": 0
+   },
+   "rngSeed": 5,
+   "rooms": [],
+   "slot": 0,
+   "tally": {
+    "deaths": 0,
+    "kills": 0,
+    "time": 0
+   },
+   "v": 1,
+   "waystones": []
+  },
+  "hero": {
+   "aether": 100,
+   "asleep": false,
+   "boss": false,
+   "burnDps": 0,
+   "burnT": 0,
+   "burnTick": 0,
+   "cd": null,
+   "contactT": 0,
+   "cullR": 0,
+   "dashCd": 0,
+   "dashCharges": 2,
+   "data": null,
+   "dead": false,
+   "elite": false,
+   "facing": 0,
+   "flash": 0,
+   "group": null,
+   "hidden": false,
+   "homeX": 0,
+   "homeY": 0,
+   "hp": 139,
+   "hurtT": 0,
+   "id": 1,
+   "invuln": 0,
+   "kbx": 0,
+   "kby": 0,
+   "kind": "hero",
+   "light": {
+    "color": "#ffc247",
+    "flicker": 0.05,
+    "i": 1.8,
+    "r": 220
+   },
+   "mass": 1,
+   "maxHp": 139,
+   "move": "walk",
+   "mult": 1,
+   "owner": null,
+   "part": false,
+   "px": 460,
+   "py": 500,
+   "r": 12,
+   "removed": false,
+   "rx": 460,
+   "ry": 500,
+   "scale": 1,
+   "shadow": 11,
+   "share": false,
+   "slowK": 1,
+   "slowT": 0,
+   "sortBias": 0,
+   "spawning": 0,
+   "state": "",
+   "stun": 0,
+   "t": 0,
+   "team": "hero",
+   "vx": 0,
+   "vy": 0,
+   "x": 460,
+   "y": 500,
+   "z": 0
+  },
+  "neutrals": [],
+  "rev": 42,
+  "rng": {
+   "fx": 2092402731,
+   "game": 1598594827
+  },
+  "sound": {
+   "ambience": "hollow",
+   "music": "hollow",
+   "unlocked": false
+  },
+  "view": {
+   "boss": null,
+   "cutscene": null,
+   "dialogue": {
+    "active": false,
+    "choiceIndex": 0,
+    "choices": null,
+    "done": false,
+    "id": null,
+    "index": -1,
+    "npc": null,
+    "shown": 0,
+    "speaker": "",
+    "speakerId": "",
+    "text": ""
+   },
+   "enemies": [],
+   "flags": [
+    "has.kindle",
+    "has.prism",
+    "has.windstep",
+    "visited.ho_01"
+   ],
+   "frame": 4800,
+   "gear": {
+    "focus": 1,
+    "greaves": 1,
+    "lantern": 1,
+    "mantle": 1
+   },
+   "hero": {
+    "aether": 100,
+    "dashing": false,
+    "dead": false,
+    "hp": 139,
+    "level": 6,
+    "maxHp": 139,
+    "points": 4,
+    "sliding": false,
+    "stats": {
+     "aetherRegen": 9.72,
+     "critChance": 0.06,
+     "critMult": 2,
+     "dashCd": 0.66,
+     "dashCharges": 2,
+     "dropMult": 1.15,
+     "emberTrail": false,
+     "glimMult": 1,
+     "hurtBoost": false,
+     "kindle": true,
+     "lightRadius": 220,
+     "maxAether": 100,
+     "maxHp": 139,
+     "moveSpeed": 196.20000000000002,
+     "pierce": 0,
+     "prism": true,
+     "resist": 0,
+     "secondWind": false,
+     "shotDmg": 27.28,
+     "shotRange": 480,
+     "shotRate": 2.3320000000000003,
+     "shotSpeed": 760,
+     "shots": 1,
+     "skillCost": 35,
+     "skillHeal": 0,
+     "spread": 0,
+     "t": {},
+     "thorns": 0,
+     "windstep": true
+    },
+    "tx": 11,
+    "ty": 12,
+    "x": 460,
+    "xp": 0,
+    "y": 500
+   },
+   "input": {
+    "context": "menu",
+    "device": "kbm"
+   },
+   "kindlings": {
+    "cinder": false,
+    "glass": false,
+    "root": false
+   },
+   "manual": true,
+   "mode": "menu",
+   "projectiles": 0,
+   "pz": {
+    "beams": 0,
+    "blocks": [],
+    "braziers": [],
+    "gates": [
+     {
+      "open": false,
+      "x": 10,
+      "y": 2
+     },
+     {
+      "open": false,
+      "x": 11,
+      "y": 2
+     },
+     {
+      "open": false,
+      "x": 12,
+      "y": 2
+     },
+     {
+      "open": false,
+      "x": 13,
+      "y": 2
+     }
+    ],
+    "mirrors": [],
+    "player": [
+     11,
+     12
+    ],
+    "runes": [
+     {
+      "lit": false,
+      "x": 10,
+      "y": 4
+     },
+     {
+      "lit": false,
+      "x": 11,
+      "y": 4
+     },
+     {
+      "lit": false,
+      "x": 12,
+      "y": 4
+     },
+     {
+      "lit": false,
+      "x": 10,
+      "y": 5
+     },
+     {
+      "lit": false,
+      "x": 11,
+      "y": 5
+     },
+     {
+      "lit": false,
+      "x": 12,
+      "y": 5
+     },
+     {
+      "lit": false,
+      "x": 10,
+      "y": 6
+     },
+     {
+      "lit": false,
+      "x": 11,
+      "y": 6
+     },
+     {
+      "lit": false,
+      "x": 12,
+      "y": 6
+     }
+    ],
+    "signals": {
+     "A": false
+    },
+    "solved": false,
+    "switches": []
+   },
+   "quests": {
+    "q_dark_lantern": {
+     "n": 0,
+     "state": "active",
+     "step": 0
+    }
+   },
+   "relics": {
+    "kindle": true,
+    "prism": true,
+    "windstep": true
+   },
+   "res": {
+    "core": 0,
+    "glass": 0,
+    "glim": 0,
+    "keys": {
+     "cinderforge": 0,
+     "glimmerdeep": 0,
+     "hearthglade": 0,
+     "hollow": 0,
+     "thornwood": 0
+    },
+    "ore": 0,
+    "resin": 0
+   },
+   "ring": {
+    "active": null,
+    "best": 0,
+    "wins": 0
+   },
+   "room": {
+    "cleared": true,
+    "id": "ho_01",
+    "sealed": false,
+    "solved": false,
+    "visit": 1
+   },
+   "scene": "play",
+   "telegraphs": 0,
+   "ui": {
+    "banner": null,
+    "bannerH": 0,
+    "editing": null,
+    "focused": "t0",
+    "held": [],
+    "modal": true,
+    "open": [
+     "hud",
+     "talent"
+    ],
+    "pausing": true,
+    "toastY": [],
+    "toasts": [],
+    "top": "talent",
+    "widgets": [
+     {
+      "disabled": false,
+      "h": 200,
+      "id": "t0",
+      "index": null,
+      "kind": "custom",
+      "screen": "talent",
+      "text": "",
+      "value": null,
+      "w": 330,
+      "x": 130,
+      "y": 120
+     },
+     {
+      "disabled": false,
+      "h": 200,
+      "id": "t1",
+      "index": null,
+      "kind": "custom",
+      "screen": "talent",
+      "text": "",
+      "value": null,
+      "w": 330,
+      "x": 500,
+      "y": 120
+     },
+     {
+      "disabled": false,
+      "h": 40,
+      "id": "later",
+      "index": null,
+      "kind": "button",
+      "screen": "talent",
+      "text": "Later",
+      "value": null,
+      "w": 180,
+      "x": 390,
+      "y": 360
+     }
+    ]
+   }
+  }
+ }
+}

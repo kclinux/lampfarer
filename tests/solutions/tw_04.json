@@ -1,0 +1,271 @@
+{
+ "room": "tw_04",
+ "shapeHash": "2ff5282edf5eae7a",
+ "by": "tools/solve.mjs",
+ "proofs": [
+  {
+   "spawn": "default",
+   "at": [
+    11,
+    12
+   ],
+   "relics": [],
+   "flags": [],
+   "actions": "n n n w n n e n w w w s s w w w s w n n n n w n e e s e e n w w n e e s e n e s s s w n n n n e n n w n e s s w n n n n n n n n n n n n e e n e e e e e e",
+   "stats": {
+    "actions": 77,
+    "pushes": 18,
+    "shots": 0,
+    "longestShot": 0,
+    "time": 24.65
+   },
+   "states": 70091,
+   "slow15": true
+  },
+  {
+   "spawn": "default",
+   "at": [
+    11,
+    12
+   ],
+   "relics": [
+    "kindle",
+    "windstep",
+    "prism"
+   ],
+   "flags": [],
+   "actions": "n n n w n n e n w w w s s w w w s w n n n n w n e e s e e n w w n e e s e n e s s s w n n n n e n n w n e s s w n n n n n n n n n n n n e e n e e e e e e",
+   "stats": {
+    "actions": 77,
+    "pushes": 18,
+    "shots": 0,
+    "longestShot": 0,
+    "time": 24.65
+   },
+   "states": 82348,
+   "slow15": true
+  },
+  {
+   "spawn": "n",
+   "at": [
+    11,
+    2
+   ],
+   "relics": [],
+   "flags": [],
+   "actions": "e e e e s e e e e e e e s s s s s s w w w w w w w w w w w w n n e n w w w s s w w w s w n n n n w n e e s e e n w w n e e s e n e s s s w n n n n e n n w n e s s w n n n n n n n n n n n n e e n e e e e e e",
+   "stats": {
+    "actions": 103,
+    "pushes": 18,
+    "shots": 0,
+    "longestShot": 0,
+    "time": 31.15
+   },
+   "states": 70091,
+   "slow15": true
+  },
+  {
+   "spawn": "n",
+   "at": [
+    11,
+    2
+   ],
+   "relics": [
+    "kindle",
+    "windstep",
+    "prism"
+   ],
+   "flags": [],
+   "actions": "e e e e s e e e e e e e s s s s s s w w w w w w w w w w w w n n e n w w w s s w w w s w n n n n w n e e s e e n w w n e e s e n e s s s w n n n n e n n w n e s s w n n n n n n n n n n n n e e n e e e e e e",
+   "stats": {
+    "actions": 103,
+    "pushes": 18,
+    "shots": 0,
+    "longestShot": 0,
+    "time": 31.15
+   },
+   "states": 82348,
+   "slow15": true
+  }
+ ],
+ "exits": [
+  {
+   "from": "spawn:default",
+   "base": null,
+   "to": "tw_03",
+   "at": [
+    11,
+    13
+   ],
+   "actions": "s"
+  },
+  {
+   "from": "spawn:default",
+   "base": null,
+   "to": "tw_05",
+   "at": [
+    11,
+    0
+   ],
+   "actions": "n n n n n e e e e e e e e e e e n n n n n w w w n w w w w w w w n"
+  },
+  {
+   "from": "spawn:n",
+   "base": null,
+   "to": "tw_03",
+   "at": [
+    11,
+    13
+   ],
+   "actions": "e e e e e e e e e e e s s s s s s s s s w w s w w w w w w w w s"
+  },
+  {
+   "from": "spawn:n",
+   "base": null,
+   "to": "tw_05",
+   "at": [
+    11,
+    0
+   ],
+   "actions": "n n"
+  },
+  {
+   "from": "proof:default||",
+   "base": {
+    "spawn": "default",
+    "relics": [],
+    "flags": []
+   },
+   "to": "tw_03",
+   "at": [
+    11,
+    13
+   ],
+   "actions": "n s s s w w w w w w w w s s s e e e s s s s s s"
+  },
+  {
+   "from": "proof:default||",
+   "base": {
+    "spawn": "default",
+    "relics": [],
+    "flags": []
+   },
+   "to": "tw_05",
+   "at": [
+    11,
+    0
+   ],
+   "actions": "n w w w w n"
+  },
+  {
+   "from": "proof:default|kindle+windstep+prism|",
+   "base": {
+    "spawn": "default",
+    "relics": [
+     "kindle",
+     "windstep",
+     "prism"
+    ],
+    "flags": []
+   },
+   "to": "tw_03",
+   "at": [
+    11,
+    13
+   ],
+   "actions": "n s s s w w w w w w w w s s s e e e s s s s s s"
+  },
+  {
+   "from": "proof:default|kindle+windstep+prism|",
+   "base": {
+    "spawn": "default",
+    "relics": [
+     "kindle",
+     "windstep",
+     "prism"
+    ],
+    "flags": []
+   },
+   "to": "tw_05",
+   "at": [
+    11,
+    0
+   ],
+   "actions": "n w w w w n"
+  },
+  {
+   "from": "proof:n||",
+   "base": {
+    "spawn": "n",
+    "relics": [],
+    "flags": []
+   },
+   "to": "tw_03",
+   "at": [
+    11,
+    13
+   ],
+   "actions": "n s s s w w w w w w w w s s s e e e s s s s s s"
+  },
+  {
+   "from": "proof:n||",
+   "base": {
+    "spawn": "n",
+    "relics": [],
+    "flags": []
+   },
+   "to": "tw_05",
+   "at": [
+    11,
+    0
+   ],
+   "actions": "n w w w w n"
+  },
+  {
+   "from": "proof:n|kindle+windstep+prism|",
+   "base": {
+    "spawn": "n",
+    "relics": [
+     "kindle",
+     "windstep",
+     "prism"
+    ],
+    "flags": []
+   },
+   "to": "tw_03",
+   "at": [
+    11,
+    13
+   ],
+   "actions": "n s s s w w w w w w w w s s s e e e s s s s s s"
+  },
+  {
+   "from": "proof:n|kindle+windstep+prism|",
+   "base": {
+    "spawn": "n",
+    "relics": [
+     "kindle",
+     "windstep",
+     "prism"
+    ],
+    "flags": []
+   },
+   "to": "tw_05",
+   "at": [
+    11,
+    0
+   ],
+   "actions": "n w w w w n"
+  }
+ ],
+ "unstable": {
+  "method": "no emitter: no signal loop possible; entry and proof states checked",
+  "states": 304878,
+  "found": 0
+ },
+ "quality": {
+  "blocks": 3,
+  "pushes": 18,
+  "longestShot": 0
+ }
+}

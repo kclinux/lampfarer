@@ -1,0 +1,461 @@
+{
+  "src/audio/ambience.js": {
+    "complexity": 1,
+    "max-lines-per-function": 1
+  },
+  "src/audio/ambience/_bed.js": {
+    "max-params": 1
+  },
+  "src/audio/instruments/_kit.js": {
+    "max-params": 2
+  },
+  "src/audio/instruments/drums.js": {
+    "max-params": 1
+  },
+  "src/audio/music.js": {
+    "complexity": 2,
+    "max-depth": 2,
+    "max-lines-per-function": 1
+  },
+  "src/audio/sfx.js": {
+    "complexity": 1,
+    "max-lines-per-function": 1,
+    "max-params": 1
+  },
+  "src/audio/sfx/_kit.js": {
+    "max-params": 10
+  },
+  "src/audio/sfx/au_lab.debug.js": {
+    "max-lines-per-function": 1
+  },
+  "src/audio/sfx/zz_kernel_audio.debug.js": {
+    "complexity": 1,
+    "max-lines-per-function": 1
+  },
+  "src/audio/tracks/_score.js": {
+    "complexity": 1,
+    "max-depth": 6,
+    "max-lines-per-function": 1
+  },
+  "src/audio/tracks/zz_au_music.debug.js": {
+    "max-lines-per-function": 1
+  },
+  "src/core/debug.js": {
+    "max-lines-per-function": 1
+  },
+  "src/game/bosses/_common.js": {
+    "max-params": 8
+  },
+  "src/game/bosses/_draw.js": {
+    "max-params": 1
+  },
+  "src/game/bosses/bellowsking/_art.js": {
+    "complexity": 3,
+    "max-lines-per-function": 1,
+    "max-params": 4
+  },
+  "src/game/bosses/bellowsking/bellowsking.js": {
+    "max-depth": 2
+  },
+  "src/game/bosses/bosses.debug.js": {
+    "complexity": 2
+  },
+  "src/game/bosses/briarmother/_art.js": {
+    "complexity": 3,
+    "max-depth": 1,
+    "max-lines-per-function": 1,
+    "max-params": 3
+  },
+  "src/game/bosses/briarmother/briarmother.js": {
+    "max-depth": 1
+  },
+  "src/game/bosses/colossus/_art.js": {
+    "complexity": 3,
+    "max-lines-per-function": 4,
+    "max-params": 2
+  },
+  "src/game/bosses/colossus/colossus.js": {
+    "complexity": 3,
+    "max-lines-per-function": 1
+  },
+  "src/game/bosses/glasswarden/_art.js": {
+    "complexity": 2,
+    "max-lines-per-function": 1,
+    "max-params": 5
+  },
+  "src/game/bosses/glasswarden/glasswarden.js": {
+    "complexity": 2
+  },
+  "src/game/combat.js": {
+    "complexity": 1,
+    "max-lines-per-function": 1
+  },
+  "src/game/cutscene.js": {
+    "complexity": 3,
+    "max-lines-per-function": 2
+  },
+  "src/game/enemies/_art.js": {
+    "max-params": 10
+  },
+  "src/game/enemies/hound.js": {
+    "complexity": 1
+  },
+  "src/game/entities.js": {
+    "complexity": 1,
+    "max-lines-per-function": 1
+  },
+  "src/game/hero/hero.js": {
+    "complexity": 1,
+    "max-depth": 1,
+    "max-lines-per-function": 1
+  },
+  "src/game/play.debug.js": {
+    "max-lines-per-function": 2
+  },
+  "src/game/projectiles.js": {
+    "complexity": 2,
+    "max-lines-per-function": 1
+  },
+  "src/game/save.js": {
+    "complexity": 4,
+    "max-lines-per-function": 1,
+    "max-params": 2
+  },
+  "src/game/savewire.js": {
+    "max-lines-per-function": 1
+  },
+  "src/game/state.js": {
+    "complexity": 1
+  },
+  "src/game/stats.js": {
+    "max-lines-per-function": 1
+  },
+  "src/gfx/art/_bits.js": {
+    "max-params": 4
+  },
+  "src/gfx/art/_figure.js": {
+    "complexity": 2,
+    "max-lines-per-function": 2,
+    "max-params": 3
+  },
+  "src/gfx/art/_tilekit.js": {
+    "complexity": 2,
+    "max-params": 7
+  },
+  "src/gfx/art/icons.js": {
+    "max-params": 1
+  },
+  "src/gfx/art/skin.js": {
+    "max-params": 4
+  },
+  "src/gfx/art/tilesets.js": {
+    "complexity": 2,
+    "max-depth": 1,
+    "max-lines-per-function": 3,
+    "max-params": 3
+  },
+  "src/gfx/art/zz_kernel_gfx.debug.js": {
+    "max-lines-per-function": 1
+  },
+  "src/gfx/paint.js": {
+    "complexity": 1,
+    "max-depth": 6,
+    "max-lines-per-function": 1,
+    "max-params": 2
+  },
+  "src/gfx/panels/_kit.js": {
+    "complexity": 6,
+    "max-lines-per-function": 4,
+    "max-params": 21
+  },
+  "src/gfx/panels/everwick_dawn.js": {
+    "max-lines-per-function": 2
+  },
+  "src/gfx/panels/everwick_freed.js": {
+    "max-params": 2
+  },
+  "src/gfx/panels/flame_swallowed.js": {
+    "max-lines-per-function": 1
+  },
+  "src/gfx/panels/hearthmere_dawn.js": {
+    "max-lines-per-function": 1
+  },
+  "src/gfx/panels/hollow_gate.js": {
+    "max-lines-per-function": 2
+  },
+  "src/gfx/panels/kindling_glass.js": {
+    "max-params": 2
+  },
+  "src/gfx/panels/kindling_root.js": {
+    "max-params": 1
+  },
+  "src/gfx/panels/lampwrights.js": {
+    "max-lines-per-function": 1
+  },
+  "src/gfx/panels/three_wardens.js": {
+    "max-lines-per-function": 1
+  },
+  "src/gfx/particles.js": {
+    "complexity": 3,
+    "max-lines-per-function": 2,
+    "max-params": 2
+  },
+  "src/gfx/renderer.js": {
+    "complexity": 1,
+    "max-lines-per-function": 1
+  },
+  "src/gfx/sprites.js": {
+    "max-params": 1
+  },
+  "src/gfx/telegraph.js": {
+    "max-params": 3
+  },
+  "src/ui/screens/_lib.js": {
+    "max-params": 3
+  },
+  "src/ui/screens/board.js": {
+    "max-params": 1
+  },
+  "src/ui/screens/create.js": {
+    "max-lines-per-function": 2
+  },
+  "src/ui/screens/hud.js": {
+    "complexity": 2,
+    "max-lines-per-function": 2
+  },
+  "src/ui/screens/journal.js": {
+    "complexity": 1,
+    "max-lines-per-function": 1,
+    "max-params": 3
+  },
+  "src/ui/screens/pause.js": {
+    "max-lines-per-function": 1
+  },
+  "src/ui/screens/slots.js": {
+    "complexity": 1,
+    "max-lines-per-function": 2
+  },
+  "src/ui/screens/waystone.js": {
+    "max-params": 1
+  },
+  "src/ui/screens/zz_kernel_samples.js": {
+    "max-lines-per-function": 1
+  },
+  "src/ui/ui.js": {
+    "complexity": 4,
+    "max-depth": 3,
+    "max-lines-per-function": 1,
+    "max-params": 8
+  },
+  "src/ui/widgets.js": {
+    "complexity": 1,
+    "max-params": 3
+  },
+  "src/world/collide.js": {
+    "complexity": 1
+  },
+  "src/world/nav.js": {
+    "complexity": 1,
+    "max-params": 1
+  },
+  "src/world/objects.js": {
+    "complexity": 1
+  },
+  "src/world/objects/_common.js": {
+    "max-params": 3
+  },
+  "src/world/objects/sign.js": {
+    "max-lines-per-function": 1
+  },
+  "src/world/puzzle-core.js": {
+    "complexity": 7,
+    "max-depth": 1,
+    "max-lines-per-function": 5,
+    "max-params": 10
+  },
+  "src/world/room.js": {
+    "complexity": 4,
+    "max-depth": 1,
+    "max-lines-per-function": 1
+  },
+  "tests/e2e/audio.music.mjs": {
+    "complexity": 1,
+    "max-lines-per-function": 1
+  },
+  "tests/e2e/audio.sfx-play.mjs": {
+    "max-lines-per-function": 2
+  },
+  "tests/e2e/audio.sfx.mjs": {
+    "complexity": 1,
+    "max-lines-per-function": 1
+  },
+  "tests/e2e/bosses.fights.mjs": {
+    "max-lines-per-function": 1
+  },
+  "tests/e2e/gameplay.fight.mjs": {
+    "complexity": 1,
+    "max-lines-per-function": 1
+  },
+  "tests/e2e/gfx.world.mjs": {
+    "max-lines-per-function": 1
+  },
+  "tests/e2e/integration.release-saves.mjs": {
+    "max-lines-per-function": 1
+  },
+  "tests/e2e/integration/bot.mjs": {
+    "complexity": 1,
+    "max-depth": 2,
+    "max-lines-per-function": 2
+  },
+  "tests/e2e/integration/inpage.js": {
+    "complexity": 4,
+    "max-depth": 3,
+    "max-lines-per-function": 1
+  },
+  "tests/e2e/integration/slices.mjs": {
+    "max-lines-per-function": 5
+  },
+  "tests/e2e/kernel.audio.mjs": {
+    "complexity": 1,
+    "max-lines-per-function": 1
+  },
+  "tests/e2e/kernel.close.mjs": {
+    "max-lines-per-function": 1
+  },
+  "tests/e2e/kernel.files.mjs": {
+    "max-lines-per-function": 1
+  },
+  "tests/e2e/kernel.gfx.mjs": {
+    "max-lines-per-function": 1
+  },
+  "tests/e2e/kernel.play.mjs": {
+    "max-lines-per-function": 1
+  },
+  "tests/e2e/kernel.save.mjs": {
+    "max-lines-per-function": 1
+  },
+  "tests/e2e/kernel.story.mjs": {
+    "max-lines-per-function": 1
+  },
+  "tests/e2e/kernel.ui-title-music.mjs": {
+    "max-lines-per-function": 1
+  },
+  "tests/e2e/kernel.ui.mjs": {
+    "max-lines-per-function": 1
+  },
+  "tests/e2e/levels.secrets.mjs": {
+    "max-lines-per-function": 1
+  },
+  "tests/e2e/objects.triggers.mjs": {
+    "max-lines-per-function": 1
+  },
+  "tests/e2e/objects.yard.mjs": {
+    "max-lines-per-function": 1
+  },
+  "tests/e2e/story.narration.mjs": {
+    "max-lines-per-function": 1
+  },
+  "tests/e2e/ui.flow.mjs": {
+    "max-lines-per-function": 1
+  },
+  "tests/e2e/ui.guards.mjs": {
+    "max-lines-per-function": 1
+  },
+  "tests/unit/audio.music.lib.mjs": {
+    "complexity": 1,
+    "max-depth": 3,
+    "max-lines-per-function": 1
+  },
+  "tests/unit/gfx.content.test.mjs": {
+    "complexity": 1,
+    "max-lines-per-function": 2
+  },
+  "tests/unit/gfx.paint.test.mjs": {
+    "max-lines-per-function": 1
+  },
+  "tests/unit/gfx.panels.test.mjs": {
+    "max-lines-per-function": 1
+  },
+  "tests/unit/kernel.audio.test.mjs": {
+    "max-lines-per-function": 1
+  },
+  "tests/unit/kernel.boss.test.mjs": {
+    "max-depth": 1
+  },
+  "tests/unit/kernel.puzzle-core.test.mjs": {
+    "complexity": 1,
+    "max-depth": 7,
+    "max-lines-per-function": 1
+  },
+  "tests/unit/kernel.save.autosave.test.mjs": {
+    "max-lines-per-function": 1
+  },
+  "tests/unit/kernel.save.hostile.test.mjs": {
+    "max-lines-per-function": 2
+  },
+  "tests/unit/kernel.save.newgame.test.mjs": {
+    "max-depth": 2
+  },
+  "tests/unit/kernel.save.store.test.mjs": {
+    "complexity": 1,
+    "max-lines-per-function": 3
+  },
+  "tests/unit/kernel.save.test.mjs": {
+    "max-lines-per-function": 6
+  },
+  "tests/unit/kernel.story-data.test.mjs": {
+    "max-lines-per-function": 1
+  },
+  "tests/unit/kernel.story.test.mjs": {
+    "max-lines-per-function": 2
+  },
+  "tests/unit/objects.test.mjs": {
+    "max-depth": 1
+  },
+  "tests/unit/save.lib.mjs": {
+    "complexity": 1,
+    "max-lines-per-function": 1
+  },
+  "tools/build.mjs": {
+    "complexity": 1,
+    "max-lines-per-function": 1
+  },
+  "tools/check-forbidden.mjs": {
+    "complexity": 2
+  },
+  "tools/frametime.mjs": {
+    "max-depth": 2
+  },
+  "tools/lib/solver/pacing.mjs": {
+    "complexity": 1
+  },
+  "tools/lib/solver/reach.mjs": {
+    "max-depth": 2
+  },
+  "tools/lib/solver/search.mjs": {
+    "complexity": 2,
+    "max-lines-per-function": 1
+  },
+  "tools/lib/solver/shots.mjs": {
+    "complexity": 1,
+    "max-depth": 4,
+    "max-lines-per-function": 1,
+    "max-params": 2
+  },
+  "tools/smoke.mjs": {
+    "max-depth": 8
+  },
+  "tools/solve.mjs": {
+    "complexity": 2,
+    "max-lines-per-function": 2
+  },
+  "tools/validate-rooms.mjs": {
+    "complexity": 2,
+    "max-depth": 14
+  },
+  "tools/validate-story.mjs": {
+    "complexity": 6,
+    "max-depth": 1,
+    "max-lines-per-function": 3
+  }
+}

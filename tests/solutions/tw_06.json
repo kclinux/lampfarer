@@ -1,0 +1,590 @@
+{
+ "room": "tw_06",
+ "shapeHash": "2a6b8749b38a7b55",
+ "by": "tools/solve.mjs",
+ "proofs": [
+  {
+   "spawn": "default",
+   "at": [
+    1,
+    6
+   ],
+   "relics": [
+    "kindle"
+   ],
+   "flags": [],
+   "actions": "e e e e Sn n n n n e e e e Ss e e e e e e e e e s s s s s s s s s w w w w w w w w w Sn e e e e e e e e e n n n n n n n n n w w w w w w w w w w w w w s s s s Se n n n n e e e e e e e e e Ss",
+   "stats": {
+    "actions": 92,
+    "pushes": 0,
+    "shots": 5,
+    "longestShot": 4,
+    "time": 23.5
+   },
+   "states": 11,
+   "slow15": true
+  },
+  {
+   "spawn": "default",
+   "at": [
+    1,
+    6
+   ],
+   "relics": [
+    "kindle",
+    "windstep",
+    "prism"
+   ],
+   "flags": [],
+   "actions": "e e e e Sn n n n n e e e e Ss e e e e e e e e e s s s s s s s s s w w w w w w w w w Sn e e e e e e e e e n n n n n n n n n w w w w w w w w w w w w w s s s s Se n n n n e e e e e e e e e Ss",
+   "stats": {
+    "actions": 92,
+    "pushes": 0,
+    "shots": 5,
+    "longestShot": 4,
+    "time": 23.5
+   },
+   "states": 11,
+   "slow15": true
+  },
+  {
+   "spawn": "e",
+   "at": [
+    21,
+    6
+   ],
+   "relics": [
+    "kindle"
+   ],
+   "flags": [],
+   "actions": "w w w n n n n w w w w w w w w w Ss e e e e e e e e e s s s s s s s s s w w w w w w w w w Sn w w w w Sn n n n n n Se s s s s s e e e e e e e e e Sn",
+   "stats": {
+    "actions": 71,
+    "pushes": 0,
+    "shots": 5,
+    "longestShot": 5,
+    "time": 18.25
+   },
+   "states": 13,
+   "slow15": true
+  },
+  {
+   "spawn": "e",
+   "at": [
+    21,
+    6
+   ],
+   "relics": [
+    "kindle",
+    "windstep",
+    "prism"
+   ],
+   "flags": [],
+   "actions": "w w w n n n n w w w w w w w w w Ss e e e e e e e e e s s s s s s s s s w w w w w w w w w Sn w w w w Sn n n n n n Se s s s s s e e e e e e e e e Sn",
+   "stats": {
+    "actions": 71,
+    "pushes": 0,
+    "shots": 5,
+    "longestShot": 5,
+    "time": 18.25
+   },
+   "states": 13,
+   "slow15": true
+  },
+  {
+   "spawn": "s",
+   "at": [
+    11,
+    12
+   ],
+   "relics": [
+    "kindle"
+   ],
+   "flags": [],
+   "actions": "n e e e e e e e n n n n n n n n n w w w w w w w w w Ss e e e e e e e e e s s s s s s s s s w w w w w w w w w Sn w w w w Sn n n n n n Se s s s s s e e e e e e e e e Sn",
+   "stats": {
+    "actions": 81,
+    "pushes": 0,
+    "shots": 5,
+    "longestShot": 5,
+    "time": 20.75
+   },
+   "states": 13,
+   "slow15": true
+  },
+  {
+   "spawn": "s",
+   "at": [
+    11,
+    12
+   ],
+   "relics": [
+    "kindle",
+    "windstep",
+    "prism"
+   ],
+   "flags": [],
+   "actions": "n e e e e e e e n n n n n n n n n w w w w w w w w w Ss e e e e e e e e e s s s s s s s s s w w w w w w w w w Sn w w w w Sn n n n n n Se s s s s s e e e e e e e e e Sn",
+   "stats": {
+    "actions": 81,
+    "pushes": 0,
+    "shots": 5,
+    "longestShot": 5,
+    "time": 20.75
+   },
+   "states": 13,
+   "slow15": true
+  }
+ ],
+ "exits": [
+  {
+   "from": "spawn:default",
+   "base": null,
+   "to": "tw_05",
+   "at": [
+    0,
+    6
+   ],
+   "actions": "w"
+  },
+  {
+   "from": "spawn:default",
+   "base": null,
+   "to": "tw_07",
+   "at": [
+    23,
+    6
+   ],
+   "actions": "e e e e Sn n n n n e e e e e e e e e e e e e s s s s e e e e e"
+  },
+  {
+   "from": "spawn:default",
+   "base": null,
+   "to": "tw_03",
+   "at": [
+    11,
+    13
+   ],
+   "actions": "e e e e Sn n n n n e e e e e e e e e e e e e s s s s s s s s s w w w w w w s s"
+  },
+  {
+   "from": "spawn:e",
+   "base": null,
+   "to": "tw_05",
+   "at": [
+    0,
+    6
+   ],
+   "actions": "w w w n n n n w w w w w w w w w w w w w Ss s s s s w w w w w"
+  },
+  {
+   "from": "spawn:e",
+   "base": null,
+   "to": "tw_07",
+   "at": [
+    23,
+    6
+   ],
+   "actions": "e e"
+  },
+  {
+   "from": "spawn:e",
+   "base": null,
+   "to": "tw_03",
+   "at": [
+    11,
+    13
+   ],
+   "actions": "s w w w s s s s w w w w w w s s"
+  },
+  {
+   "from": "spawn:s",
+   "base": null,
+   "to": "tw_05",
+   "at": [
+    0,
+    6
+   ],
+   "actions": "n w w w w w w Sn n n n n w w w w w"
+  },
+  {
+   "from": "spawn:s",
+   "base": null,
+   "to": "tw_07",
+   "at": [
+    23,
+    6
+   ],
+   "actions": "n e e e e e e e n n n n e e e e e"
+  },
+  {
+   "from": "spawn:s",
+   "base": null,
+   "to": "tw_03",
+   "at": [
+    11,
+    13
+   ],
+   "actions": "s"
+  },
+  {
+   "from": "proof:default|kindle|",
+   "base": {
+    "spawn": "default",
+    "relics": [
+     "kindle"
+    ],
+    "flags": []
+   },
+   "to": "tw_05",
+   "at": [
+    0,
+    6
+   ],
+   "actions": "w w w w w w w w w s s s s w w w w w"
+  },
+  {
+   "from": "proof:default|kindle|",
+   "base": {
+    "spawn": "default",
+    "relics": [
+     "kindle"
+    ],
+    "flags": []
+   },
+   "to": "tw_07",
+   "at": [
+    23,
+    6
+   ],
+   "actions": "e e e e s s s s e e e e e"
+  },
+  {
+   "from": "proof:default|kindle|",
+   "base": {
+    "spawn": "default",
+    "relics": [
+     "kindle"
+    ],
+    "flags": []
+   },
+   "to": "tw_03",
+   "at": [
+    11,
+    13
+   ],
+   "actions": "e e e e s s s s s s s s s w w w w w w s s"
+  },
+  {
+   "from": "proof:default|kindle+windstep+prism|",
+   "base": {
+    "spawn": "default",
+    "relics": [
+     "kindle",
+     "windstep",
+     "prism"
+    ],
+    "flags": []
+   },
+   "to": "tw_05",
+   "at": [
+    0,
+    6
+   ],
+   "actions": "w w w w w w w w w s s s s w w w w w"
+  },
+  {
+   "from": "proof:default|kindle+windstep+prism|",
+   "base": {
+    "spawn": "default",
+    "relics": [
+     "kindle",
+     "windstep",
+     "prism"
+    ],
+    "flags": []
+   },
+   "to": "tw_07",
+   "at": [
+    23,
+    6
+   ],
+   "actions": "e e e e s s s s e e e e e"
+  },
+  {
+   "from": "proof:default|kindle+windstep+prism|",
+   "base": {
+    "spawn": "default",
+    "relics": [
+     "kindle",
+     "windstep",
+     "prism"
+    ],
+    "flags": []
+   },
+   "to": "tw_03",
+   "at": [
+    11,
+    13
+   ],
+   "actions": "e e e e s s s s s s s s s w w w w w w s s"
+  },
+  {
+   "from": "proof:e|kindle|",
+   "base": {
+    "spawn": "e",
+    "relics": [
+     "kindle"
+    ],
+    "flags": []
+   },
+   "to": "tw_05",
+   "at": [
+    0,
+    6
+   ],
+   "actions": "w w w w w w w w w n n n n w w w w w"
+  },
+  {
+   "from": "proof:e|kindle|",
+   "base": {
+    "spawn": "e",
+    "relics": [
+     "kindle"
+    ],
+    "flags": []
+   },
+   "to": "tw_07",
+   "at": [
+    23,
+    6
+   ],
+   "actions": "e e e e n n n n e e e e e"
+  },
+  {
+   "from": "proof:e|kindle|",
+   "base": {
+    "spawn": "e",
+    "relics": [
+     "kindle"
+    ],
+    "flags": []
+   },
+   "to": "tw_03",
+   "at": [
+    11,
+    13
+   ],
+   "actions": "w w s s"
+  },
+  {
+   "from": "proof:e|kindle+windstep+prism|",
+   "base": {
+    "spawn": "e",
+    "relics": [
+     "kindle",
+     "windstep",
+     "prism"
+    ],
+    "flags": []
+   },
+   "to": "tw_05",
+   "at": [
+    0,
+    6
+   ],
+   "actions": "w w w w w w w w w n n n n w w w w w"
+  },
+  {
+   "from": "proof:e|kindle+windstep+prism|",
+   "base": {
+    "spawn": "e",
+    "relics": [
+     "kindle",
+     "windstep",
+     "prism"
+    ],
+    "flags": []
+   },
+   "to": "tw_07",
+   "at": [
+    23,
+    6
+   ],
+   "actions": "e e e e n n n n e e e e e"
+  },
+  {
+   "from": "proof:e|kindle+windstep+prism|",
+   "base": {
+    "spawn": "e",
+    "relics": [
+     "kindle",
+     "windstep",
+     "prism"
+    ],
+    "flags": []
+   },
+   "to": "tw_03",
+   "at": [
+    11,
+    13
+   ],
+   "actions": "w w s s"
+  },
+  {
+   "from": "proof:s|kindle|",
+   "base": {
+    "spawn": "s",
+    "relics": [
+     "kindle"
+    ],
+    "flags": []
+   },
+   "to": "tw_05",
+   "at": [
+    0,
+    6
+   ],
+   "actions": "w w w w w w w w w n n n n w w w w w"
+  },
+  {
+   "from": "proof:s|kindle|",
+   "base": {
+    "spawn": "s",
+    "relics": [
+     "kindle"
+    ],
+    "flags": []
+   },
+   "to": "tw_07",
+   "at": [
+    23,
+    6
+   ],
+   "actions": "e e e e n n n n e e e e e"
+  },
+  {
+   "from": "proof:s|kindle|",
+   "base": {
+    "spawn": "s",
+    "relics": [
+     "kindle"
+    ],
+    "flags": []
+   },
+   "to": "tw_03",
+   "at": [
+    11,
+    13
+   ],
+   "actions": "w w s s"
+  },
+  {
+   "from": "proof:s|kindle+windstep+prism|",
+   "base": {
+    "spawn": "s",
+    "relics": [
+     "kindle",
+     "windstep",
+     "prism"
+    ],
+    "flags": []
+   },
+   "to": "tw_05",
+   "at": [
+    0,
+    6
+   ],
+   "actions": "w w w w w w w w w n n n n w w w w w"
+  },
+  {
+   "from": "proof:s|kindle+windstep+prism|",
+   "base": {
+    "spawn": "s",
+    "relics": [
+     "kindle",
+     "windstep",
+     "prism"
+    ],
+    "flags": []
+   },
+   "to": "tw_07",
+   "at": [
+    23,
+    6
+   ],
+   "actions": "e e e e n n n n e e e e e"
+  },
+  {
+   "from": "proof:s|kindle+windstep+prism|",
+   "base": {
+    "spawn": "s",
+    "relics": [
+     "kindle",
+     "windstep",
+     "prism"
+    ],
+    "flags": []
+   },
+   "to": "tw_03",
+   "at": [
+    11,
+    13
+   ],
+   "actions": "w w s s"
+  }
+ ],
+ "unstable": {
+  "method": "no emitter: no signal loop possible; entry and proof states checked",
+  "states": 74,
+  "found": 0
+ },
+ "quality": {
+  "blocks": 0,
+  "pushes": 0,
+  "longestShot": 5
+ },
+ "freeAim": [
+  {
+   "relics": [],
+   "grid": {
+    "ok": false,
+    "reason": "exhausted"
+   },
+   "free": {
+    "ok": false,
+    "aims": []
+   }
+  },
+  {
+   "relics": [
+    "kindle"
+   ],
+   "grid": {
+    "ok": true,
+    "moves": 5
+   },
+   "free": {
+    "ok": true,
+    "moves": 5,
+    "aims": []
+   }
+  },
+  {
+   "relics": [
+    "kindle",
+    "windstep",
+    "prism"
+   ],
+   "grid": {
+    "ok": true,
+    "moves": 5
+   },
+   "free": {
+    "ok": true,
+    "moves": 5,
+    "aims": []
+   }
+  }
+ ]
+}

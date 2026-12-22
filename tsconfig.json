@@ -1,0 +1,26 @@
+{
+  // The type check of the game in src/ (docs/STANDARDS.md 5): JSDoc types, checked in JavaScript. The tools and the
+  // tests have their own, tools/tsconfig.json and tests/tsconfig.json; `npm run typecheck` runs all three, and the
+  // gate's lint stage fails on one type error.
+  // The language and the library are those of the bundle: esbuild writes it for ES2020 and it runs in a browser, so
+  // a newer built-in or a Node name used in src/ is an error ("lib", https://www.typescriptlang.org/tsconfig/#lib).
+  "compilerOptions": {
+    "noEmit": true,
+    "allowJs": true,
+    "checkJs": true,
+    "target": "es2020",
+    "lib": ["es2020", "dom", "dom.iterable"],
+    // Resolved as the bundler resolves it (https://www.typescriptlang.org/tsconfig/#moduleResolution).
+    "module": "es2020",
+    "moduleResolution": "bundler",
+    // No package types: the game has no runtime packages and runs in no Node.
+    "types": [],
+    "skipLibCheck": true,
+    // Every strict check (https://www.typescriptlang.org/tsconfig/#strict). In the pinned TypeScript 6.0 that is
+    // noImplicitAny, noImplicitThis, strictNullChecks, strictFunctionTypes, strictBindCallApply,
+    // strictPropertyInitialization, strictBuiltinIteratorReturn and useUnknownInCatchVariables; none is turned off.
+    "strict": true,
+    "maxNodeModuleJsDepth": 0
+  },
+  "include": ["src/**/*.js", "types/*.d.ts"]
+}

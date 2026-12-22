@@ -1,0 +1,9 @@
+{
+  // The type check of the tests (docs/STANDARDS.md 5): JSDoc types, checked in JavaScript. The tests run on the same
+  // Node as the tools, and the e2e scenarios hand functions to the browser as the page tools do, so every compiler
+  // option is the tools' own, taken over from ../tools/tsconfig.json ("extends",
+  // https://www.typescriptlang.org/tsconfig/#extends). Only the files differ: the tests' modules, and the page half
+  // of the playthrough bot, which is a plain script (e2e/integration/inpage.js).
+  "extends": "../tools/tsconfig.json",
+  "include": ["**/*.mjs", "**/*.js", "../types/*.d.ts"]
+}

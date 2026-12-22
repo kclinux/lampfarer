@@ -1,0 +1,30 @@
+{
+  // knip (npm run deps): unused files, exports and dependencies. docs/STANDARDS.md 1 and 9.
+  "$schema": "./node_modules/knip/schema-jsonc.json",
+  "entry": [
+    // The game. The build adds every content file through the generated module `lf:content`
+    // (tools/lib/content-list.mjs, CONTENT_DIRS; a file whose name starts with _ is a helper, not content),
+    // the two debug files through `lf:debug`, and the kernels of tools/content-plugin.mjs through `lf:kernels`.
+    "src/main.js",
+    "src/{story,world/objects,world/data,world/rooms,gfx/art,gfx/fx,gfx/weather,gfx/panels}/**/*.js",
+    "src/{audio/sfx,audio/instruments,audio/tracks,audio/ambience,game/hero,game/enemies,game/projectiles,game/bosses,ui/screens}/**/*.js",
+    "!src/**/_*.js",
+    "src/core/debug.js",
+    "src/game/play.debug.js",
+    "src/{game/save,audio/audio,ui/ui,game/dialogue,game/cutscene}.js",
+    // Command-line tools, and the test files the runners find by name.
+    "tools/*.mjs",
+    "tests/unit/*.test.mjs",
+    "tests/e2e/*.mjs",
+    "tests/golden/scenarios.mjs",
+  ],
+  // The tree that ships: the three code folders and the config files at the root.
+  "project": ["src/**/*.js", "tools/**/*.mjs", "tests/**/*.{js,mjs}", "*.js"],
+  // `lf:content`, `lf:debug` and `lf:kernels` are modules the build generates (tools/content-plugin.mjs), declared
+  // for the type check in types/globals.d.ts; they are not a package.
+  "ignoreDependencies": ["lf"],
+  // Read as text and put into the page by tests/e2e/integration/bot.mjs; nothing imports it.
+  "ignoreFiles": ["tests/e2e/integration/inpage.js"],
+  // A system tool an audio test calls when it is there; not a package.
+  "ignoreBinaries": ["ffmpeg"],
+}

@@ -1,0 +1,419 @@
+{
+ "scenario": "new-game-stonewarden",
+ "about": "title, New Game, character creation with the stonewarden, the opening scenes skipped, a walk in the first room",
+ "every": 60,
+ "checkpoints": [
+  {"frame":18,"label":"begun","changed":{"camera":"c5a44c6e","cutscene":"a5ec7b10","enemies":"741638a5","g.codex":"741638a5","g.difficulty":"cf086a2b","g.flags":"18968ff8","g.gear":"a3726eed","g.hero":"da88520e","g.hubVisits":"350ca8af","g.kindlings":"352de87d","g.meta":"e46a8438","g.moths":"741638a5","g.pos":"f9fc7d39","g.quests":"4868faaa","g.relics":"cc94a242","g.res":"88a694df","g.respawn":"f9fc7d39","g.ring":"10abb1ec","g.rngSeed":"340ca71c","g.rooms":"741638a5","g.slot":"350ca8af","g.tally":"4fa77e54","g.v":"340ca71c","g.waystones":"741638a5","hero":"9f39a01f","neutrals":"741638a5","rev":"310ca263","rng":"2c3f9624","sound":"40c1ee14","view.boss":"77074ba4","view.cutscene":"3d2e8a3c","view.dialogue":"809e7ea8","view.enemies":"741638a5","view.flags":"18968ff8","view.frame":"13eb1dac","view.gear":"a3726eed","view.hero":"35484207","view.input":"319fec10","view.kindlings":"352de87d","view.manual":"4db211e5","view.mode":"c27702d9","view.projectiles":"350ca8af","view.pz":"1b5b5db7","view.quests":"3bcbb1c1","view.relics":"cc94a242","view.res":"88a694df","view.ring":"93efd7f7","view.room":"be6cc16a","view.scene":"056a32b3","view.telegraphs":"350ca8af","view.ui":"61dcc2c1"}},
+  {"frame":60,"label":"","changed":{"cutscene":"ead3cc68","rng":"764b1ff7","view.frame":"15e8e23b"}},
+  {"frame":120,"label":"","changed":{"rng":"d770e1df","view.frame":"733864ae"}},
+  {"frame":180,"label":"","changed":{"cutscene":"2f7175ab","g.codex":"be4dc1a3","g.flags":"13d92de9","g.quests":"8b4a7177","g.tally":"9e8f814e","hero":"3708eebd","rev":"17eb23f8","rng":"bf22cb51","sound":"b9b26675","view.cutscene":"77074ba4","view.flags":"13d92de9","view.frame":"f71f9c94","view.input":"d90bd19e","view.mode":"16882615","view.quests":"fd438207","view.ui":"c592ba2a"}},
+  {"frame":198,"label":"playing","changed":{"g.tally":"f070adf3","rng":"8c8fc927","view.frame":"f521d805"}},
+  {"frame":240,"label":"","changed":{"camera":"f3c4b0be","g.tally":"47b15277","hero":"4627a8df","rng":"9e7ede3f","view.frame":"2bdd6db9","view.hero":"220e4417","view.pz":"762f3b91"}},
+  {"frame":300,"label":"","changed":{"camera":"e841b0f6","g.tally":"be252ad1","hero":"6dcea0b0","rng":"e3477db1","view.frame":"454ff132","view.hero":"28e8cc51","view.projectiles":"340ca71c","view.pz":"43ca9395","view.ui":"e30318d7"}},
+  {"frame":360,"label":"","changed":{"camera":"cb029210","g.tally":"24c04477","hero":"42478cbb","rng":"67c116a8","view.frame":"d1554ac4","view.hero":"b360f2c8","view.projectiles":"360caa42","view.pz":"7a8e0f19","view.ui":"700adeeb"}},
+  {"frame":420,"label":"","changed":{"camera":"864b3b9e","g.tally":"f677d9b6","hero":"b5289ecd","rng":"26e3b9bb","view.frame":"9e2b78c9","view.hero":"3549f5ac","view.projectiles":"350ca8af","view.pz":"1b5b5db7","view.ui":"fd04c784"}},
+  {"frame":480,"label":"","changed":{"camera":"a9d1131a","g.tally":"637fd24d","hero":"9fb6e1e8","rng":"12397355","view.frame":"1a4440e3","view.hero":"d225d04e","view.pz":"73aa6498","view.ui":"aa33f58c"}},
+  {"frame":540,"label":"","changed":{"camera":"4ac6fa62","g.tally":"23bfa91e","hero":"35263fa8","rng":"19fac0c2","view.frame":"c3a28c54","view.hero":"3435ed7d","view.pz":"b1fdbd78","view.ui":"7d3c694a"}},
+  {"frame":600,"label":"","changed":{"camera":"159057f8","g.tally":"0285769a","hero":"d0508118","rng":"03e35c9d","view.frame":"889bd751","view.hero":"7648a466","view.pz":"021196c0"}},
+  {"frame":660,"label":"","changed":{"camera":"80064026","g.tally":"07a046e0","hero":"e4b8e504","rng":"b4169d88","view.frame":"8caae827","view.hero":"73a89d27","view.pz":"b216fe61","view.ui":"f77b3bd7"}},
+  {"frame":708,"label":"end","changed":{"camera":"28673e0c","g.tally":"8b8b1212","hero":"f04dd640","rng":"5abcd290","view.frame":"10c7493e","view.hero":"12fa7e67","view.pz":"b1fdbd78"}}
+ ],
+ "errors": [],
+ "final": {
+  "camera": {
+   "busy": false,
+   "rot": 0,
+   "sx": 618.6044810981596,
+   "sy": 570.6048084234443,
+   "trauma": 0,
+   "x": 618.6044810981596,
+   "y": 570.6048084234443,
+   "zoom": 1
+  },
+  "cutscene": {
+   "active": null,
+   "actors": [],
+   "caption": null,
+   "hold": 0,
+   "panel": null,
+   "queued": 0,
+   "step": -1,
+   "steps": 0,
+   "sub": null,
+   "title": null
+  },
+  "enemies": [],
+  "g": {
+   "codex": [
+    "cx_everwick",
+    "cx_gloam",
+    "cx_maren",
+    "cx_oathstone",
+    "cx_wardens"
+   ],
+   "difficulty": "adventure",
+   "flags": [
+    "cs.cs_arrival",
+    "cs.cs_intro",
+    "met_maren",
+    "visited.hg_01"
+   ],
+   "gear": {
+    "focus": 1,
+    "greaves": 1,
+    "lantern": 1,
+    "mantle": 1
+   },
+   "hero": {
+    "aether": 100,
+    "attrs": {
+     "focus": 2,
+     "luck": 1,
+     "might": 3,
+     "swift": 1,
+     "vigor": 4
+    },
+    "boon": "kindled_heart",
+    "cls": "stonewarden",
+    "hearts": 0,
+    "hp": 1000000000,
+    "level": 1,
+    "look": {
+     "cloak": 0,
+     "hair": 0,
+     "skin": 0,
+     "style": 0
+    },
+    "name": "Warden",
+    "points": 4,
+    "talents": [],
+    "xp": 0
+   },
+   "hubVisits": 0,
+   "kindlings": {
+    "cinder": false,
+    "glass": false,
+    "root": false
+   },
+   "meta": {
+    "build": "",
+    "kind": "auto",
+    "savedAt": 0
+   },
+   "moths": [],
+   "pos": {
+    "room": "hg_01",
+    "spawn": "default"
+   },
+   "quests": [
+    [
+     "q_dark_lantern",
+     {
+      "n": 0,
+      "s": 1,
+      "step": 1
+     }
+    ],
+    [
+     "q_root",
+     {
+      "n": 0,
+      "s": 1,
+      "step": 0
+     }
+    ]
+   ],
+   "relics": {
+    "kindle": false,
+    "prism": false,
+    "windstep": false
+   },
+   "res": {
+    "core": 0,
+    "glass": 0,
+    "glim": 0,
+    "keys": {
+     "cinderforge": 0,
+     "glimmerdeep": 0,
+     "hearthglade": 0,
+     "hollow": 0,
+     "thornwood": 0
+    },
+    "ore": 0,
+    "resin": 0
+   },
+   "respawn": {
+    "room": "hg_01",
+    "spawn": "default"
+   },
+   "ring": {
+    "best": 0,
+    "wins": 0
+   },
+   "rngSeed": 1,
+   "rooms": [],
+   "slot": 0,
+   "tally": {
+    "deaths": 0,
+    "kills": 0,
+    "time": 9.000000000000027
+   },
+   "v": 1,
+   "waystones": []
+  },
+  "hero": {
+   "aether": 100,
+   "asleep": false,
+   "boss": false,
+   "burnDps": 0,
+   "burnT": 0,
+   "burnTick": 0,
+   "cd": null,
+   "contactT": 0,
+   "cullR": 0,
+   "dashCd": 0.26999999999999935,
+   "dashCharges": 0,
+   "data": null,
+   "dead": false,
+   "elite": false,
+   "facing": 0.7853981633974483,
+   "flash": 0,
+   "group": null,
+   "hidden": false,
+   "homeX": 0,
+   "homeY": 0,
+   "hp": 193,
+   "hurtT": 0,
+   "id": 1,
+   "invuln": -0.006666666666666637,
+   "kbx": 0,
+   "kby": 0,
+   "kind": "hero",
+   "light": {
+    "color": "#ffc247",
+    "flicker": 0.05,
+    "i": 1.8,
+    "r": 220
+   },
+   "mass": 1,
+   "maxHp": 193,
+   "move": "walk",
+   "mult": 1,
+   "owner": null,
+   "part": false,
+   "px": 630.3604509676728,
+   "py": 585.0901384676737,
+   "r": 12,
+   "removed": false,
+   "rx": 700,
+   "ry": 620,
+   "scale": 1,
+   "shadow": 11,
+   "share": false,
+   "slowK": 1,
+   "slowT": 0,
+   "sortBias": 0,
+   "spawning": 0,
+   "state": "",
+   "stun": 0,
+   "t": 0,
+   "team": "hero",
+   "vx": 0,
+   "vy": 0,
+   "x": 630.3604509676728,
+   "y": 585.0901384676737,
+   "z": 0
+  },
+  "neutrals": [],
+  "rev": 14,
+  "rng": {
+   "fx": 1798428416,
+   "game": 4049401458
+  },
+  "sound": {
+   "ambience": "village",
+   "music": "hearthglade",
+   "unlocked": false
+  },
+  "view": {
+   "boss": null,
+   "cutscene": null,
+   "dialogue": {
+    "active": false,
+    "choiceIndex": 0,
+    "choices": null,
+    "done": false,
+    "id": null,
+    "index": -1,
+    "npc": null,
+    "shown": 0,
+    "speaker": "",
+    "speakerId": "",
+    "text": ""
+   },
+   "enemies": [],
+   "flags": [
+    "cs.cs_arrival",
+    "cs.cs_intro",
+    "met_maren",
+    "visited.hg_01"
+   ],
+   "frame": 708,
+   "gear": {
+    "focus": 1,
+    "greaves": 1,
+    "lantern": 1,
+    "mantle": 1
+   },
+   "hero": {
+    "aether": 100,
+    "dashing": false,
+    "dead": false,
+    "hp": 193,
+    "level": 1,
+    "maxHp": 193,
+    "points": 4,
+    "sliding": false,
+    "stats": {
+     "aetherRegen": 10.44,
+     "critChance": 0.02,
+     "critMult": 2,
+     "dashCd": 0.72,
+     "dashCharges": 1,
+     "dropMult": 1.05,
+     "emberTrail": false,
+     "glimMult": 1,
+     "hurtBoost": false,
+     "kindle": false,
+     "lightRadius": 220,
+     "maxAether": 100,
+     "maxHp": 193,
+     "moveSpeed": 185.4,
+     "pierce": 0,
+     "prism": false,
+     "resist": 0,
+     "secondWind": false,
+     "shotDmg": 8.68,
+     "shotRange": 320,
+     "shotRate": 3.3600000000000003,
+     "shotSpeed": 480,
+     "shots": 3,
+     "skillCost": 45,
+     "skillHeal": 0,
+     "spread": 0.24434609527920614,
+     "t": {},
+     "thorns": 0,
+     "windstep": false
+    },
+    "tx": 15,
+    "ty": 14,
+    "x": 630.4,
+    "xp": 0,
+    "y": 585.1
+   },
+   "input": {
+    "context": "game",
+    "device": "kbm"
+   },
+   "kindlings": {
+    "cinder": false,
+    "glass": false,
+    "root": false
+   },
+   "manual": true,
+   "mode": "playing",
+   "projectiles": 0,
+   "pz": {
+    "beams": 0,
+    "blocks": [],
+    "braziers": [],
+    "gates": [
+     {
+      "open": false,
+      "x": 17,
+      "y": 1
+     },
+     {
+      "open": false,
+      "x": 18,
+      "y": 1
+     }
+    ],
+    "mirrors": [],
+    "player": [
+     15,
+     14
+    ],
+    "runes": [],
+    "signals": {},
+    "solved": false,
+    "switches": []
+   },
+   "quests": {
+    "q_dark_lantern": {
+     "n": 0,
+     "state": "active",
+     "step": 1
+    },
+    "q_root": {
+     "n": 0,
+     "state": "active",
+     "step": 0
+    }
+   },
+   "relics": {
+    "kindle": false,
+    "prism": false,
+    "windstep": false
+   },
+   "res": {
+    "core": 0,
+    "glass": 0,
+    "glim": 0,
+    "keys": {
+     "cinderforge": 0,
+     "glimmerdeep": 0,
+     "hearthglade": 0,
+     "hollow": 0,
+     "thornwood": 0
+    },
+    "ore": 0,
+    "resin": 0
+   },
+   "ring": {
+    "active": null,
+    "best": 0,
+    "wins": 0
+   },
+   "room": {
+    "cleared": true,
+    "id": "hg_01",
+    "sealed": false,
+    "solved": false,
+    "visit": 1
+   },
+   "scene": "play",
+   "telegraphs": 0,
+   "ui": {
+    "banner": null,
+    "bannerH": 0,
+    "editing": null,
+    "focused": null,
+    "held": [],
+    "modal": false,
+    "open": [
+     "hud"
+    ],
+    "pausing": false,
+    "toastY": [
+     -1
+    ],
+    "toasts": [
+     "Written in the journal: The Wardens"
+    ],
+    "top": "hud",
+    "widgets": []
+   }
+  }
+ }
+}

@@ -1,0 +1,46 @@
+// Thornwood 1: FIGHT (teach). The forest edge. A few thornlings and one spitter to learn
+// shooting and dashing on open ground with trees for cover. Secret: a moth on a ledge across
+// a two-tile gap in the south-west corner (Windstep, on a return visit).
+export default {
+  id: 'tw_01',
+  name: 'Thornwood Verge',
+  region: 'thornwood',
+  w: 32,
+  h: 16,
+  layout: [
+    '########..######################',
+    '#TTTTTT....TTTTTTTTTTTTTTTTTTTT#',
+    '#TTT,,......,,TTT,,,,,,,TTTTTTT#',
+    '#TT,,,...........,,,.....,TTTTT#',
+    '#T,,,.....T.....p.........,,TTT#',
+    '#T,,.....,,,..........n.....,TT#',
+    '#T,...T...,,,.....T.........,.T#',
+    '#..........................,....',
+    '#T.........p.................,..',
+    '#T,....T.......,,,......T.....T#',
+    '#T,,,..........,,,,.........TTT#',
+    '#TToo,......T........n.....TTTT#',
+    '#x.oo...........p..........TTTT#',
+    '#..oo,,,,..............TTTTTTTT#',
+    '#TToo,,.......TTTTTTTTTTTTTTTTT#',
+    '################################',
+  ],
+  legend: {
+    n: { tile: 'floor', obj: { type: 'node', kind: 'resin' } },
+  },
+  objects: [
+    { type: 'exit', x: 31, y: 7, w: 1, h: 2, to: 'hg_01', spawn: 'w' },
+    { type: 'exit', x: 8, y: 0, w: 2, h: 1, to: 'tw_02', spawn: 's' },
+    { type: 'moth', x: 1, y: 12, id: 'moth_tw_3' },
+    { type: 'tablet', x: 13, y: 3, codex: 'tab_tw_1' },
+    { type: 'sign', x: 27, y: 5, text: 'The Thornwood. Keep to the old trail, and keep your lantern lit.' },
+    { type: 'enemy', kind: 'thornling', x: 12, y: 5 },
+    { type: 'enemy', kind: 'thornling', x: 18, y: 8 },
+    { type: 'enemy', kind: 'thornling', x: 9, y: 9 },
+    { type: 'enemy', kind: 'spitter', x: 20, y: 4 },
+  ],
+  spawns: { default: [30, 8], e: [30, 7], n: [8, 1] },
+  props: { dark: 0.15, music: 'thornwood', ambience: 'forest', weather: 'leaves' },
+  onEnter: null,
+  map: [1, 5],
+};

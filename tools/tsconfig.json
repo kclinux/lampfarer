@@ -1,0 +1,25 @@
+{
+  // The type check of the tools (docs/STANDARDS.md 5): JSDoc types, checked in JavaScript, at the language level of
+  // the Node the project declares in package.json "engines" (22). Target, library and module follow the community
+  // base for Node 22 (https://github.com/tsconfig/bases/blob/main/bases/node22.json). The DOM library is added
+  // because the page tools hand functions to the browser (page.evaluate). The game's own check is ../tsconfig.json;
+  // the tests' check, ../tests/tsconfig.json, extends this one.
+  "compilerOptions": {
+    "noEmit": true,
+    "allowJs": true,
+    "checkJs": true,
+    "target": "es2022",
+    "lib": ["es2024", "dom", "dom.iterable"],
+    "module": "nodenext",
+    "moduleResolution": "nodenext",
+    // Node's own types (pinned in package.json).
+    "types": ["node"],
+    "skipLibCheck": true,
+    // Every strict check (https://www.typescriptlang.org/tsconfig/#strict). In the pinned TypeScript 6.0 that is
+    // noImplicitAny, noImplicitThis, strictNullChecks, strictFunctionTypes, strictBindCallApply,
+    // strictPropertyInitialization, strictBuiltinIteratorReturn and useUnknownInCatchVariables; none is turned off.
+    "strict": true,
+    "maxNodeModuleJsDepth": 0
+  },
+  "include": ["**/*.mjs", "../types/*.d.ts"]
+}

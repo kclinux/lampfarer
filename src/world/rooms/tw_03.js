@@ -1,0 +1,52 @@
+// Thornwood 3: FIGHT (test). A crossroads clearing: thornlings, two spitters, a briar boar
+// and a wisp, with trees to break the boar's charge. Bounty b_tw_3 asks to clear it without
+// being hit. Secret: a bramble-sealed nook in the west wall (Kindle) with a chest and a moth.
+// East: the shortcut to the Lamplit Mere, sealed by Gloam-bramble until burned (permanent).
+export default {
+  id: 'tw_03',
+  name: 'Bramblecross',
+  region: 'thornwood',
+  w: 28,
+  h: 16,
+  layout: [
+    '#############..#############',
+    '#TTTTTTTTTTTT..TTTTTTTTTTTT#',
+    '#TTTT,,,.......,,,....TTTTT#',
+    '#x..T......,,.....T......TT#',
+    '#.C.%.....T.....,,.........#',
+    '#...T.......p..........n...#',
+    '#TTTT......,,,.....T...TTTT#',
+    '#.........T.........,...b...',
+    '#....p..............,...b...',
+    '#TT.......T.....T......TTTT#',
+    '#T....,,,..........T.......#',
+    '#T.n......T.......,,,......#',
+    '#TT.....,,......T.......TTT#',
+    '#TTTT.......,,.......TTTTTT#',
+    '#TTTTTTTTTTTT..TTTTTTTTTTTT#',
+    '#############..#############',
+  ],
+  legend: {
+    n: { tile: 'floor', obj: { type: 'node', kind: 'resin' } },
+    b: { tile: 'floor', obj: { type: 'bramble', permanent: true } },
+  },
+  objects: [
+    { type: 'exit', x: 13, y: 15, w: 2, h: 1, to: 'tw_02', spawn: 'n' },
+    { type: 'exit', x: 13, y: 0, w: 2, h: 1, to: 'tw_04', spawn: 's' },
+    { type: 'exit', x: 27, y: 7, w: 1, h: 2, to: 'tw_06', spawn: 's' },
+    { type: 'moth', x: 1, y: 3, id: 'moth_tw_1' },
+    { type: 'chest', x: 2, y: 4, loot: { glim: 30, resin: 3 } },
+    { type: 'tablet', x: 16, y: 2, codex: 'tab_tw_2' },
+    { type: 'enemy', kind: 'thornling', x: 8, y: 5 },
+    { type: 'enemy', kind: 'thornling', x: 18, y: 10 },
+    { type: 'enemy', kind: 'thornling', x: 6, y: 11 },
+    { type: 'enemy', kind: 'spitter', x: 14, y: 3 },
+    { type: 'enemy', kind: 'spitter', x: 21, y: 5 },
+    { type: 'enemy', kind: 'boar', x: 16, y: 8 },
+    { type: 'enemy', kind: 'wisp', x: 12, y: 12 },
+  ],
+  spawns: { default: [13, 14], s: [13, 14], n: [13, 1], e: [26, 7] },
+  props: { dark: 0.2, music: 'thornwood', ambience: 'forest', weather: 'leaves' },
+  onEnter: null,
+  map: [1, 3],
+};

@@ -1,0 +1,15 @@
+node_modules/
+dist/
+out/
+.DS_Store
+*.log
+*.wick.json
+!tests/unit/fixtures/**
+# MP3s are not kept in git; they are backed up outside the repository.
+assets/music/*.mp3
+assets/voice/*.mp3
+releases/*/release/music/
+releases/*/release/voice/
+
+# A local Python virtual environment, if one is made: installed packages, not ours.
+.venv/
