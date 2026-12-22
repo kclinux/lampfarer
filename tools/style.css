@@ -1,0 +1,26 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  background: #000;
+  overflow: hidden;
+}
+
+canvas {
+  display: block;
+  position: absolute;
+  left: 0;
+  top: 0;
+  background: #000;
+  cursor: crosshair;
+}
+
+/* The canvas takes the keyboard focus (its tabindex in template.html). When the focus came from the keyboard, a ring
+   drawn just inside the edge shows it (WCAG 2.2 success criterion 2.4.7, Focus Visible): 2 CSS pixels, a light amber
+   that stands out against the black page. A mouse click shows no ring. */
+canvas:focus-visible {
+  outline: 2px solid #ffd27a;
+  outline-offset: -2px;
+}

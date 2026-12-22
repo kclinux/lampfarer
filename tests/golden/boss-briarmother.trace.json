@@ -1,0 +1,496 @@
+{
+ "scenario": "boss-briarmother",
+ "about": "the Briarmother fight in its arena, won by the boss bot of the debug build (__LF.extensions.bo.fight), then its defeat scene",
+ "every": 60,
+ "checkpoints": [
+  {"frame":60,"label":"","changed":{"camera":"30967dc0","cutscene":"f086149b","enemies":"64735f16","g.codex":"741638a5","g.difficulty":"cf086a2b","g.flags":"800e2e84","g.gear":"a3726eed","g.hero":"316b4afd","g.hubVisits":"350ca8af","g.kindlings":"352de87d","g.meta":"e46a8438","g.moths":"741638a5","g.pos":"f9fc7d39","g.quests":"4868faaa","g.relics":"ca5f51c7","g.res":"88a694df","g.respawn":"f9fc7d39","g.ring":"10abb1ec","g.rngSeed":"320ca3f6","g.rooms":"741638a5","g.slot":"350ca8af","g.tally":"4fa77e54","g.v":"340ca71c","g.waystones":"741638a5","hero":"9df08139","neutrals":"741638a5","rev":"300ca0d0","rng":"37e2f2b8","sound":"66a776a0","view.boss":"c200026d","view.cutscene":"cfd8b2a8","view.dialogue":"809e7ea8","view.enemies":"e4561e7e","view.flags":"800e2e84","view.frame":"15e8e23b","view.gear":"a3726eed","view.hero":"938f573b","view.input":"319fec10","view.kindlings":"352de87d","view.manual":"4db211e5","view.mode":"c27702d9","view.projectiles":"350ca8af","view.pz":"5f273b73","view.quests":"3bcbb1c1","view.relics":"ca5f51c7","view.res":"88a694df","view.ring":"93efd7f7","view.room":"0de150a9","view.scene":"056a32b3","view.telegraphs":"350ca8af","view.ui":"20538184"}},
+  {"frame":120,"label":"","changed":{"camera":"5c28c971","rng":"9b01e418","view.frame":"733864ae"}},
+  {"frame":180,"label":"","changed":{"camera":"77c1f72d","cutscene":"bc219966","rng":"abdf2007","view.frame":"f71f9c94"}},
+  {"frame":240,"label":"","changed":{"cutscene":"d3081492","rng":"0e48c1d2","view.frame":"2bdd6db9","view.ui":"61dcc2c1"}},
+  {"frame":300,"label":"","changed":{"rng":"1595b536","view.frame":"454ff132"}},
+  {"frame":360,"label":"","changed":{"rng":"9ab03562","view.frame":"d1554ac4"}},
+  {"frame":420,"label":"","changed":{"rng":"da8c4b4e","view.frame":"9e2b78c9"}},
+  {"frame":480,"label":"","changed":{"cutscene":"e6db366a","rng":"1a3d1700","view.frame":"1a4440e3"}},
+  {"frame":540,"label":"","changed":{"rng":"58688209","view.frame":"c3a28c54"}},
+  {"frame":600,"label":"","changed":{"rng":"d1fe14b7","view.frame":"889bd751"}},
+  {"frame":660,"label":"","changed":{"camera":"b2d01cc1","cutscene":"1e120761","rng":"bace56ca","view.frame":"8caae827"}},
+  {"frame":708,"label":"fight","changed":{"camera":"fe3e5ea6","cutscene":"2f7175ab","enemies":"60097205","g.flags":"f14d3036","rev":"320ca3f6","rng":"7399ba00","sound":"7a08cf80","view.cutscene":"77074ba4","view.flags":"f14d3036","view.frame":"10c7493e","view.input":"d90bd19e","view.mode":"16882615","view.ui":"d9c91cba"}},
+  {"frame":720,"label":"","changed":{"camera":"261b6a66","enemies":"52c9eb98","g.tally":"9e8f814e","hero":"ef6897cf","rng":"b37bbf86","view.frame":"1cc2def4","view.hero":"2609a737","view.projectiles":"340ca71c","view.pz":"ca0bfcb8"}},
+  {"frame":780,"label":"","changed":{"camera":"c0e2a575","enemies":"ce87535b","g.tally":"47b15277","hero":"56207a1f","rng":"a6b2c3cb","view.frame":"98dba70e","view.hero":"dbc902bd","view.projectiles":"370cabd5","view.pz":"5abfbe43","view.telegraphs":"340ca71c"}},
+  {"frame":840,"label":"","changed":{"camera":"544c5f39","enemies":"1ed9ec32","g.tally":"be252ad1","hero":"630f6280","rng":"2f7f365f","view.enemies":"f68d8b16","view.frame":"c59585bb","view.hero":"c32804fe","view.projectiles":"350ca8af","view.pz":"dd449f31"}},
+  {"frame":900,"label":"","changed":{"camera":"634de885","enemies":"152de6a9","g.tally":"9424c3f3","hero":"ca663d8d","rng":"c9cc97ad","view.enemies":"cf153082","view.frame":"ddcad4b4","view.hero":"ac0022bb","view.projectiles":"300ca0d0","view.pz":"04aa1e3b","view.telegraphs":"360caa42"}},
+  {"frame":960,"label":"","changed":{"camera":"03d1937a","enemies":"b5bab822","g.tally":"c6b7a1ef","hero":"a9746347","rng":"88ccd067","view.enemies":"cc31eee0","view.frame":"51c57b22","view.hero":"17e1b6e9","view.projectiles":"370cabd5","view.pz":"ec900654"}},
+  {"frame":1020,"label":"","changed":{"camera":"63697540","enemies":"c8b7fb75","g.tally":"bf8c3f07","hero":"73474ad8","rng":"b200c2e0","view.boss":"c4d285f2","view.enemies":"8e472741","view.frame":"8e9cf1f6","view.hero":"7fa33ff6","view.projectiles":"310ca263","view.pz":"7aecabd7","view.telegraphs":"350ca8af"}},
+  {"frame":1080,"label":"","changed":{"camera":"c376e8d7","enemies":"8c13f914","g.tally":"718c9630","hero":"0c84327d","rng":"cdfde1a6","view.boss":"4b79cb1c","view.enemies":"818f8d2e","view.frame":"12ab394c","view.hero":"2e12297c","view.projectiles":"360caa42","view.pz":"2f4b00e8"}},
+  {"frame":1140,"label":"","changed":{"camera":"90a1a190","enemies":"7ac577c6","g.hero":"bcfca7b6","g.res":"08fb3dc2","g.tally":"342172f1","hero":"db887e5f","rev":"1beb2a44","rng":"9d8b1120","view.boss":"66e678a1","view.enemies":"4c0d3847","view.frame":"0925474b","view.hero":"86b90cc5","view.projectiles":"310ca263","view.pz":"d7ccc382","view.res":"08fb3dc2","view.telegraphs":"340ca71c"}},
+  {"frame":1200,"label":"","changed":{"camera":"04cc4e00","enemies":"af9a3b7a","g.tally":"c7939a67","hero":"115e5b1f","rng":"c9f484bf","view.boss":"c9c119d0","view.enemies":"b6b39d2a","view.frame":"ffc664ba","view.hero":"e9260edf","view.pz":"69783ced","view.telegraphs":"310ca263"}},
+  {"frame":1260,"label":"","changed":{"camera":"67271166","enemies":"1d9fdb9e","g.tally":"945dd0ff","hero":"8eb823ec","rng":"18f76aaa","view.boss":"ae40df07","view.enemies":"0dee7165","view.frame":"6bcb8bec","view.hero":"33803266","view.projectiles":"360caa42","view.pz":"990fb74d"}},
+  {"frame":1320,"label":"","changed":{"camera":"0296e923","enemies":"d1e6d8b8","g.tally":"91f935ce","hero":"5d77bcbd","rng":"75fcfdd8","view.enemies":"96feb372","view.frame":"ea62f217","view.hero":"d595f715","view.pz":"ac05a62a","view.telegraphs":"340ca71c"}},
+  {"frame":1380,"label":"","changed":{"camera":"1e17911a","enemies":"0e206ba7","g.tally":"69e0ac26","hero":"fa86a8ef","rng":"42c63a72","view.boss":"95a618dc","view.enemies":"20aa075a","view.frame":"6e4a29fd","view.hero":"dba03765","view.projectiles":"310ca263","view.pz":"615af89d"}},
+  {"frame":1440,"label":"","changed":{"camera":"d21c6aca","enemies":"21daea8b","g.tally":"22722023","hero":"029bd2ae","rng":"9ff0225e","view.boss":"d63b1d64","view.enemies":"c88a7a69","view.frame":"5e18cd7c","view.hero":"1b3e6627","view.projectiles":"370cabd5","view.telegraphs":"370cabd5"}},
+  {"frame":1500,"label":"","changed":{"camera":"47a0871a","enemies":"3d1184fd","g.hero":"7249414b","g.tally":"e8157a0c","hero":"4a74210c","rev":"1deb2d6a","rng":"56cc879d","view.boss":"2e8226b6","view.enemies":"65bbac01","view.frame":"45e37e83","view.hero":"16cabe61","view.projectiles":"350ca8af","view.pz":"dc34dc5f","view.telegraphs":"350ca8af"}},
+  {"frame":1560,"label":"","changed":{"camera":"3f92ef36","enemies":"03c96ef9","g.hero":"dee08b20","g.res":"463fa31a","g.tally":"dd441452","hero":"1511619e","rev":"8ff29ca5","rng":"c9ff5143","view.boss":"7d5f7037","view.enemies":"fd1cb6ee","view.frame":"d1e8d815","view.hero":"06995cca","view.projectiles":"370cabd5","view.res":"463fa31a"}},
+  {"frame":1620,"label":"","changed":{"camera":"1f7cd62c","enemies":"a9bef98d","g.tally":"bf2d113b","rng":"da05dffd","view.boss":"3a5ea6d3","view.enemies":"e0b7037b","view.frame":"b876549c","view.projectiles":"360caa42"}},
+  {"frame":1680,"label":"","changed":{"camera":"200d3c1e","enemies":"ed041675","g.tally":"547df2af","hero":"e428a025","rng":"ff5605e6","view.boss":"245ae904","view.enemies":"7aa30b61","view.frame":"b46743c6","view.hero":"b2be8acc","view.pz":"615af89d","view.telegraphs":"360caa42"}},
+  {"frame":1740,"label":"","changed":{"camera":"739fc3ec","enemies":"ffd42a16","g.tally":"dba61300","hero":"80d5f93f","rng":"f676c466","view.boss":"c84cb289","view.enemies":"43bb526e","view.frame":"3acd19bd","view.hero":"6b281a54","view.projectiles":"370cabd5","view.pz":"b64749bc","view.telegraphs":"350ca8af"}},
+  {"frame":1800,"label":"","changed":{"camera":"3646bb46","enemies":"3357cb3b","g.tally":"25ddeb01","rng":"d3d421d6","view.boss":"54791eaf","view.enemies":"05912f70","view.frame":"aac3962c","view.projectiles":"300ca0d0","view.telegraphs":"360caa42"}},
+  {"frame":1860,"label":"","changed":{"camera":"cdfa96d0","enemies":"60926d6e","g.hero":"9d1ab3ed","g.tally":"9c5ff09b","hero":"891d9998","rev":"89f29333","rng":"c6a9c8d5","view.boss":"03d976ce","view.enemies":"b696c1e2","view.frame":"3ebe6efa","view.hero":"b5bd652a","view.projectiles":"340ca71c","view.telegraphs":"350ca8af"}},
+  {"frame":1920,"label":"","changed":{"camera":"fce9ac01","enemies":"370b8b58","g.res":"9c069001","g.tally":"07c0e7f7","hero":"ff738a5f","rev":"8bf29659","rng":"5f0ec91c","view.boss":"f7d906a1","view.enemies":"6047f327","view.frame":"9d55a2c5","view.hero":"7f1e7f5f","view.projectiles":"370cabd5","view.res":"9c069001"}},
+  {"frame":1980,"label":"","changed":{"camera":"b42d6768","enemies":"48f8f581","g.hero":"09b1fdc2","g.tally":"59fa9e24","hero":"f6b1cf33","rev":"95f2a617","rng":"3586ca2a","view.boss":"20370894","view.enemies":"ed0128d8","view.frame":"19475b6f","view.hero":"531c0e30","view.projectiles":"340ca71c","view.pz":"e7a368b6","view.telegraphs":"340ca71c"}},
+  {"frame":2040,"label":"","changed":{"camera":"7a3ed584","enemies":"3c1e8c43","g.tally":"2e0487f4","hero":"3ac7cae2","rng":"d9b5eee5","view.boss":"8202f4af","view.enemies":"8ba849d0","view.frame":"3a24b6f3","view.hero":"b3673ba4","view.pz":"31f7783d","view.telegraphs":"350ca8af"}},
+  {"frame":2100,"label":"","changed":{"camera":"6c85d446","enemies":"0614b0a5","g.tally":"dd474e31","hero":"8c66cd8a","rng":"5014136d","view.boss":"6acb0617","view.enemies":"311c9e75","view.frame":"53973a6c","view.hero":"e5675d23","view.projectiles":"350ca8af","view.pz":"503c2d5c","view.telegraphs":"370cabd5"}},
+  {"frame":2160,"label":"","changed":{"camera":"ff0035ad","enemies":"566d09a1","g.hero":"bead5277","g.tally":"37dfcd97","hero":"4aca0e51","rev":"87f05176","rng":"b12fc862","view.enemies":"862b4f53","view.frame":"e792133a","view.hero":"e0b22641","view.projectiles":"370cabd5","view.pz":"27f7c022","view.telegraphs":"350ca8af"}},
+  {"frame":2220,"label":"","changed":{"camera":"f0881bf9","enemies":"a7997e17","g.res":"ea1518df","g.tally":"26783f2c","hero":"a02e5c75","rev":"85f04e50","rng":"05ef9c74","view.enemies":"fa9764dd","view.frame":"1c4fe45f","view.projectiles":"300ca0d0","view.res":"ea1518df","view.telegraphs":"360caa42"}},
+  {"frame":2280,"label":"","changed":{"camera":"b21e6ea7","enemies":"d5fa3d38","g.tally":"90cafd34","hero":"437b44da","rng":"3e7797f4","view.enemies":"e7d49977","view.frame":"205ef535","view.hero":"661ac04d","view.pz":"dc34dc5f","view.telegraphs":"350ca8af"}},
+  {"frame":2340,"label":"","changed":{"camera":"ebbd383e","enemies":"fa10e88b","g.tally":"66596f2b","hero":"ff5eac8b","rng":"d2f37930","view.boss":"09be0be5","view.enemies":"afbbe606","view.frame":"29bdd7c6","view.hero":"a42dfdd4","view.projectiles":"360caa42","view.telegraphs":"340ca71c"}},
+  {"frame":2400,"label":"","changed":{"camera":"bd97433f","enemies":"6b815ccd","g.res":"205155fc","g.tally":"72694e44","hero":"e9cadfc8","rev":"86f04fe3","rng":"f5d95cc0","view.boss":"6278ffdc","view.enemies":"78e7daae","view.frame":"96936eab","view.hero":"692e5865","view.pz":"ffb0bf61","view.res":"205155fc","view.telegraphs":"350ca8af"}},
+  {"frame":2460,"label":"","changed":{"camera":"531a3389","enemies":"149b95a4","g.tally":"f6129c49","hero":"19277590","rng":"3734cfda","view.boss":"dfe0d4d2","view.enemies":"a2174f79","view.frame":"2298c83d","view.hero":"c2414d6d","view.projectiles":"310ca263","view.pz":"c1a05a4d"}},
+  {"frame":2520,"label":"","changed":{"camera":"f8ff327e","enemies":"b6a39712","g.tally":"8cc28d87","hero":"3228414a","rng":"77046af8","view.boss":"cb937e49","view.enemies":"4148df75","view.frame":"a4016212","view.hero":"2e85ddd6","view.projectiles":"370cabd5","view.pz":"55896e85","view.telegraphs":"18eb258b"}},
+  {"frame":2580,"label":"","changed":{"camera":"1123f844","enemies":"a0a58cda","g.tally":"d2090193","hero":"7dc3d599","rng":"7686cfdd","view.enemies":"12679408","view.frame":"a81072e8","view.hero":"71eafe6d","view.projectiles":"1eeb2efd","view.pz":"b1a0ff2c","view.telegraphs":"340ca71c"}},
+  {"frame":2640,"label":"","changed":{"camera":"086a8afe","enemies":"84fe71f5","g.tally":"9dd22821","hero":"067d9ace","rng":"a7bccb81","view.boss":"50751efa","view.enemies":"0cc1840a","view.frame":"6d09bde5","view.hero":"069aad8f","view.projectiles":"3d0cb547","view.pz":"d1a58ae7"}},
+  {"frame":2700,"label":"","changed":{"camera":"8f6fe018","enemies":"604a523c","g.tally":"497b1f51","hero":"9ac7c564","rng":"9d3b6b40","view.boss":"17fe66f4","view.enemies":"ed661759","view.frame":"7668a076","view.hero":"a09bb054","view.projectiles":"360caa42","view.pz":"bfa02ac6"}},
+  {"frame":2760,"label":"","changed":{"camera":"93925ca5","enemies":"5c0dfb76","g.tally":"255bbe06","hero":"49b9aa3b","rng":"1c339d5e","view.boss":"bcce4c24","view.enemies":"c51f0751","view.frame":"72598fa0","view.hero":"9ad4bf4f","view.pz":"7aecabd7"}},
+  {"frame":2820,"label":"","changed":{"camera":"8d6110dc","enemies":"2fb34300","g.hero":"b74bf6a9","g.res":"53c9dcdd","g.tally":"c6a93296","hero":"8bca3291","rev":"8be38bcf","rng":"c272637e","view.boss":"94fe2e21","view.enemies":"2ae220ae","view.frame":"bdfd7b9d","view.hero":"0ec6fda7","view.projectiles":"370cabd5","view.res":"53c9dcdd","view.telegraphs":"350ca8af"}},
+  {"frame":2880,"label":"","changed":{"camera":"fd0cacd4","enemies":"89b16e8c","g.tally":"0cdeeb50","rng":"6a0f45af","view.boss":"eec92af5","view.enemies":"f99438b1","view.frame":"3a1643b7"}},
+  {"frame":2940,"label":"","changed":{"camera":"d5ac7b45","enemies":"393d746b","g.tally":"ae59f079","rng":"8372ddee","view.boss":"4d7a4caa","view.enemies":"92115eed","view.frame":"33618560"}},
+  {"frame":3000,"label":"","changed":{"camera":"05f6a5f4","enemies":"2703a196","g.tally":"ff8275a0","hero":"736716b4","rng":"0cf1a87a","view.boss":"3cbd5bb3","view.enemies":"b1205655","view.frame":"1ed86626","view.hero":"786deb23","view.pz":"d486e163"}},
+  {"frame":3060,"label":"","changed":{"camera":"bc42b460","enemies":"63420da6","g.tally":"56de6fe3","rng":"da8c3ea2","view.boss":"b2116b73","view.enemies":"204aca92","view.frame":"9aca1ed0","view.projectiles":"330ca589","view.telegraphs":"360caa42"}},
+  {"frame":3120,"label":"","changed":{"camera":"09187806","enemies":"22b0c278","g.tally":"7f42889f","hero":"90d7aa3d","rng":"0a2bd1e1","view.boss":"f0e797a1","view.enemies":"290482b0","view.frame":"0ab22803","view.hero":"a6ba1940","view.projectiles":"340ca71c","view.telegraphs":"1deb2d6a"}},
+  {"frame":3180,"label":"","changed":{"camera":"1f557469","enemies":"a17d272a","g.hero":"23e3407e","g.res":"31989469","g.tally":"8eec710b","hero":"1e81bdd0","rev":"90e393ae","rng":"c748d0ab","view.boss":"4c62daf1","view.enemies":"b54b5b9e","view.frame":"8e995fe9","view.hero":"1f2c3d66","view.projectiles":"1eeb2efd","view.pz":"87884d2c","view.res":"31989469","view.telegraphs":"370cabd5"}},
+  {"frame":3240,"label":"","changed":{"camera":"739d95a6","enemies":"5a401b10","g.hero":"497a42b0","g.res":"ad048227","g.tally":"55fea839","hero":"fdac6987","rev":"86e14559","rng":"2f3ef1e7","view.boss":"cdc187d9","view.enemies":"69108fe0","view.frame":"d9b3b5d4","view.hero":"22f7024b","view.projectiles":"1beb2a44","view.pz":"2f4b00e8","view.res":"ad048227","view.telegraphs":"350ca8af"}},
+  {"frame":3300,"label":"","changed":{"camera":"0a9239aa","enemies":"9d0110cd","g.hero":"dba5c45b","g.res":"e48dc110","g.tally":"2c42b7d2","hero":"cbc41549","rev":"8be14d38","rng":"9e20629b","view.boss":"f9a3763b","view.enemies":"a48c77b6","view.frame":"c041325b","view.hero":"d33fb1f7","view.projectiles":"370cabd5","view.pz":"7aecabd7","view.res":"e48dc110"}},
+  {"frame":3360,"label":"","changed":{"camera":"fa491f3a","enemies":"77eff467","g.tally":"4d21b611","hero":"35b3e0df","rng":"ead04b9d","view.boss":"39470f87","view.enemies":"5e24679b","view.frame":"4c468bed","view.hero":"aa68e2b1","view.pz":"ec900654","view.telegraphs":"360caa42"}},
+  {"frame":3420,"label":"","changed":{"camera":"f6db3419","enemies":"f6290464","g.tally":"d03736e1","hero":"08d0c1d2","rng":"af0e5130","view.boss":"6e5466fb","view.enemies":"5ede856c","view.frame":"4f5c8aa0","view.hero":"61a010bb","view.projectiles":"350ca8af","view.pz":"d8cfbbb5","view.telegraphs":"350ca8af"}},
+  {"frame":3480,"label":"","changed":{"camera":"e7289cc3","enemies":"670746bf","g.tally":"ffeefbcb","hero":"9741caeb","rng":"673a3468","view.boss":"4d775ef3","view.enemies":"cfad501f","view.frame":"eb75851a","view.hero":"0208bd26"}},
+  {"frame":3540,"label":"","changed":{"camera":"333a0a8a","enemies":"b2551cf8","g.tally":"426201e1","hero":"6e34513f","rng":"b6ab4a63","view.enemies":"8af6ffef","view.frame":"41ee9739","view.hero":"3d0cb2dd","view.projectiles":"360caa42","view.telegraphs":"360caa42"}},
+  {"frame":3600,"label":"","changed":{"camera":"26dad749","enemies":"954ffb24","g.tally":"eb18150d","hero":"ddceeb20","rng":"81a95884","view.enemies":"cc722f27","view.frame":"7d44fe1c","view.hero":"921bc2ce","view.projectiles":"350ca8af","view.telegraphs":"350ca8af"}},
+  {"frame":3660,"label":"","changed":{"camera":"19afbdec","enemies":"001aa3e4","g.tally":"304fa040","hero":"fea87eae","rng":"670e1e41","view.boss":"5ba6b377","view.enemies":"6cdc51fc","view.frame":"113fd6ea","view.hero":"baf6ca4f","view.projectiles":"370cabd5","view.pz":"bfa02ac6","view.telegraphs":"370cabd5"}},
+  {"frame":3720,"label":"","changed":{"camera":"48f35503","enemies":"e60972ae","g.tally":"392f2339","hero":"92009d3c","rng":"2cb1548c","view.boss":"c0cdd8f2","view.enemies":"b18b5fbd","view.frame":"6fd70ab5","view.hero":"826e7b16","view.projectiles":"340ca71c","view.pz":"0e994a01","view.telegraphs":"350ca8af"}},
+  {"frame":3780,"label":"","changed":{"camera":"9277ca56","enemies":"3781c316","g.tally":"5c8c6a11","hero":"d50bcc8d","rng":"777279ee","view.boss":"e6d0a0a4","view.enemies":"783f397e","view.frame":"6bc7f9df","view.hero":"f86b9872","view.pz":"b3604441","view.telegraphs":"17eb23f8"}},
+  {"frame":3840,"label":"","changed":{"camera":"1cb844be","enemies":"84626c6c","g.tally":"43b31d98","hero":"c88fdf31","rng":"3559fab2","view.boss":"15690c10","view.enemies":"3161eee2","view.frame":"1ef2955a","view.hero":"79eefa5f","view.projectiles":"18eb258b","view.pz":"3bd4422b","view.telegraphs":"1deb2d6a"}},
+  {"frame":3900,"label":"","changed":{"camera":"a8f458eb","enemies":"defcd853","g.tally":"15f22046","hero":"afbca472","rng":"e9de0dd0","view.enemies":"1f54c66f","view.frame":"75449809","view.hero":"a37e9984","view.projectiles":"1aeb28b1","view.pz":"f4b6a53e","view.telegraphs":"370cabd5"}},
+  {"frame":3960,"label":"","changed":{"camera":"5055406b","enemies":"ef5dabf7","g.tally":"9d2334af","hero":"e571df5f","rng":"88e84b45","view.enemies":"37d60607","view.frame":"f952df5f","view.hero":"0f12cdc7","view.projectiles":"320ca3f6","view.pz":"6fbdc67c","view.telegraphs":"300ca0d0"}},
+  {"frame":4020,"label":"","changed":{"camera":"1e0d1f15","enemies":"131d4669","g.tally":"53fe607f","hero":"44e2e801","rng":"e07b6bd1","view.enemies":"418b3269","view.frame":"40a33123","view.hero":"975445c3","view.projectiles":"310ca263","view.pz":"e75b60d1","view.telegraphs":"350ca8af"}},
+  {"frame":4080,"label":"","changed":{"camera":"e4c16a9a","enemies":"7c6918d5","g.tally":"6d4ef0ab","hero":"5e1f98b1","rng":"c971c915","view.boss":"e79b38c2","view.enemies":"435e4807","view.frame":"c48a6909","view.hero":"2e0d76ea","view.projectiles":"360caa42","view.pz":"489f311b","view.telegraphs":"340ca71c"}},
+  {"frame":4140,"label":"","changed":{"camera":"3800ae20","enemies":"c183b3e3","g.tally":"f3b3bcc1","rng":"3e7ff0ca","view.boss":"430faec4","view.enemies":"3b2a9ad6","view.frame":"ddfcec82","view.projectiles":"370cabd5","view.telegraphs":"370cabd5"}},
+  {"frame":4200,"label":"","changed":{"camera":"5f9e9f94","enemies":"2a7970a1","g.tally":"08f4abec","rng":"3e8e7070","view.enemies":"3a2317b5","view.frame":"f76f6ffb","view.projectiles":"360caa42","view.telegraphs":"360caa42"}},
+  {"frame":4216,"label":"won","changed":{"camera":"93da7e0a","cutscene":"7fc4e697","enemies":"741638a5","g.tally":"ce0596c5","rng":"c383998b","view.boss":"77074ba4","view.cutscene":"26c0080b","view.enemies":"741638a5","view.frame":"6b6c5500","view.input":"319fec10","view.mode":"c27702d9","view.projectiles":"370cabd5","view.telegraphs":"310ca263","view.ui":"61dcc2c1"}},
+  {"frame":4260,"label":"","changed":{"camera":"6239c51f","cutscene":"e230d106","rng":"c5d42b42","view.frame":"0374000d","view.telegraphs":"370cabd5"}},
+  {"frame":4320,"label":"","changed":{"camera":"1de48899","rng":"c2a14a98","view.frame":"839f6562","view.telegraphs":"350ca8af"}},
+  {"frame":4380,"label":"","changed":{"camera":"647b308c","cutscene":"fb786446","rng":"e22cf2dd","view.frame":"87ae7638"}},
+  {"frame":4440,"label":"","changed":{"cutscene":"88cef8c6","rng":"954bdca1","view.frame":"77dfa059"}},
+  {"frame":4500,"label":"","changed":{"rng":"2b0e3557","view.frame":"915223d2"}},
+  {"frame":4560,"label":"","changed":{"rng":"297ceb6e","view.frame":"9d56b3e4"}},
+  {"frame":4620,"label":"","changed":{"rng":"77250023","view.frame":"a7054855"}},
+  {"frame":4680,"label":"","changed":{"cutscene":"33583d9b","rng":"31b47fb9","view.frame":"a2f6377f"}},
+  {"frame":4740,"label":"","changed":{"rng":"c78c77fe","view.frame":"bb2b8678"}},
+  {"frame":4800,"label":"","changed":{"rng":"91bf7522","view.frame":"2c720c29"}},
+  {"frame":4860,"label":"","changed":{"rng":"1db5f01f","view.frame":"30811cff"}},
+  {"frame":4920,"label":"","changed":{"cutscene":"6921d33a","rng":"70d53acd","view.frame":"40e7fc2c"}},
+  {"frame":4980,"label":"","changed":{"rng":"c124d53f","view.frame":"3cd8eb56"}},
+  {"frame":5040,"label":"","changed":{"rng":"d6fabf1b","view.frame":"b951b924"}},
+  {"frame":5100,"label":"","changed":{"rng":"e5b265f3","view.frame":"9fdf35ab"}},
+  {"frame":5160,"label":"","changed":{"rng":"72f670c6","view.frame":"2be48f3d"}},
+  {"frame":5220,"label":"","changed":{"cutscene":"26f46d42","rng":"3bcc1b55","view.frame":"13af4044"}},
+  {"frame":5280,"label":"","changed":{"rng":"36398f6c","view.frame":"8fc8085e"}},
+  {"frame":5340,"label":"","changed":{"rng":"43789950","view.frame":"765584e5"}},
+  {"frame":5400,"label":"","changed":{"camera":"ff9d894e","cutscene":"5875e244","rng":"ebeff1a5","view.frame":"5ce3016c"}},
+  {"frame":5451,"label":"end","changed":{"camera":"c6ca5216","cutscene":"2f7175ab","g.codex":"6076d9e7","g.flags":"2e47e6de","g.hero":"518bb0f8","g.kindlings":"a39bdc36","g.meta":"e4a1c195","g.pos":"5af26b06","g.res":"e9cc0af9","g.rooms":"f30437a9","hero":"cea54954","rev":"0ce8d410","rng":"fe2bac53","view.cutscene":"77074ba4","view.flags":"2e47e6de","view.frame":"e9db909e","view.hero":"d9fbf8a4","view.input":"d90bd19e","view.kindlings":"a39bdc36","view.mode":"16882615","view.res":"e9cc0af9","view.room":"d7f1f899","view.ui":"b23f5c10"}}
+ ],
+ "errors": [],
+ "final": {
+  "camera": {
+   "busy": false,
+   "rot": 0,
+   "sx": 640,
+   "sy": 450,
+   "trauma": 0,
+   "x": 640,
+   "y": 450,
+   "zoom": 1
+  },
+  "cutscene": {
+   "active": null,
+   "actors": [],
+   "caption": null,
+   "hold": 0,
+   "panel": null,
+   "queued": 0,
+   "step": -1,
+   "steps": 0,
+   "sub": null,
+   "title": null
+  },
+  "enemies": [],
+  "g": {
+   "codex": [
+    "cx_orla"
+   ],
+   "difficulty": "adventure",
+   "flags": [
+    "boss.briarmother.dead",
+    "boss.briarmother.seen",
+    "cs.cs_briarmother_defeat",
+    "cs.cs_briarmother_intro",
+    "has.kindle",
+    "kindling.root",
+    "kindlings.1",
+    "tw_08.cleared",
+    "visited.tw_08"
+   ],
+   "gear": {
+    "focus": 1,
+    "greaves": 1,
+    "lantern": 1,
+    "mantle": 1
+   },
+   "hero": {
+    "aether": 100,
+    "attrs": {
+     "focus": 4,
+     "luck": 1,
+     "might": 2,
+     "swift": 2,
+     "vigor": 1
+    },
+    "boon": "kindled_heart",
+    "cls": "emberwright",
+    "hearts": 0,
+    "hp": 117,
+    "level": 5,
+    "look": {
+     "cloak": 0,
+     "hair": 0,
+     "skin": 0,
+     "style": 0
+    },
+    "name": "Warden",
+    "points": 6,
+    "talents": [],
+    "xp": 70
+   },
+   "hubVisits": 0,
+   "kindlings": {
+    "cinder": false,
+    "glass": false,
+    "root": true
+   },
+   "meta": {
+    "build": "1.1.1-debug",
+    "kind": "auto",
+    "savedAt": 1767225600000
+   },
+   "moths": [],
+   "pos": {
+    "room": "tw_08",
+    "spawn": "default"
+   },
+   "quests": [
+    [
+     "q_dark_lantern",
+     {
+      "n": 0,
+      "s": 1,
+      "step": 0
+     }
+    ]
+   ],
+   "relics": {
+    "kindle": true,
+    "prism": false,
+    "windstep": false
+   },
+   "res": {
+    "core": 1,
+    "glass": 0,
+    "glim": 25,
+    "keys": {
+     "cinderforge": 0,
+     "glimmerdeep": 0,
+     "hearthglade": 0,
+     "hollow": 0,
+     "thornwood": 0
+    },
+    "ore": 0,
+    "resin": 4
+   },
+   "respawn": {
+    "room": "hg_01",
+    "spawn": "default"
+   },
+   "ring": {
+    "best": 0,
+    "wins": 0
+   },
+   "rngSeed": 7,
+   "rooms": [
+    [
+     "tw_08",
+     {
+      "c": 1,
+      "h": 0,
+      "n": 0,
+      "nb": 0
+     }
+    ]
+   ],
+   "slot": 0,
+   "tally": {
+    "deaths": 0,
+    "kills": 11,
+    "time": 55.366666666664806
+   },
+   "v": 1,
+   "waystones": []
+  },
+  "hero": {
+   "aether": 100,
+   "asleep": false,
+   "boss": false,
+   "burnDps": 0,
+   "burnT": 0,
+   "burnTick": 0,
+   "cd": null,
+   "contactT": 0,
+   "cullR": 0,
+   "dashCd": 0,
+   "dashCharges": 1,
+   "data": null,
+   "dead": false,
+   "elite": false,
+   "facing": -2.268555538236596,
+   "flash": -0.016666666666666646,
+   "group": null,
+   "hidden": false,
+   "homeX": 0,
+   "homeY": 0,
+   "hp": 117,
+   "hurtT": -0.016666666666666618,
+   "id": 1,
+   "invuln": -7.28583859910259e-16,
+   "kbx": 0,
+   "kby": 0,
+   "kind": "hero",
+   "light": {
+    "color": "#ffc247",
+    "flicker": 0.05,
+    "i": 1.8,
+    "r": 220
+   },
+   "mass": 1,
+   "maxHp": 117,
+   "move": "walk",
+   "mult": 1,
+   "owner": null,
+   "part": false,
+   "px": 688.006284054042,
+   "py": 516.5205117157398,
+   "r": 12,
+   "removed": false,
+   "rx": 540,
+   "ry": 660,
+   "scale": 1,
+   "shadow": 11,
+   "share": false,
+   "slowK": 1,
+   "slowT": 0,
+   "sortBias": 0,
+   "spawning": 0,
+   "state": "",
+   "stun": 0,
+   "t": 0,
+   "team": "hero",
+   "vx": 0,
+   "vy": 0,
+   "x": 688.006284054042,
+   "y": 516.5205117157398,
+   "z": 0
+  },
+  "neutrals": [],
+  "rev": 69,
+  "rng": {
+   "fx": 2147228547,
+   "game": 2118897981
+  },
+  "sound": {
+   "ambience": "forest",
+   "music": "subboss",
+   "unlocked": false
+  },
+  "view": {
+   "boss": null,
+   "cutscene": null,
+   "dialogue": {
+    "active": false,
+    "choiceIndex": 0,
+    "choices": null,
+    "done": false,
+    "id": null,
+    "index": -1,
+    "npc": null,
+    "shown": 0,
+    "speaker": "",
+    "speakerId": "",
+    "text": ""
+   },
+   "enemies": [],
+   "flags": [
+    "boss.briarmother.dead",
+    "boss.briarmother.seen",
+    "cs.cs_briarmother_defeat",
+    "cs.cs_briarmother_intro",
+    "has.kindle",
+    "kindling.root",
+    "kindlings.1",
+    "tw_08.cleared",
+    "visited.tw_08"
+   ],
+   "frame": 5451,
+   "gear": {
+    "focus": 1,
+    "greaves": 1,
+    "lantern": 1,
+    "mantle": 1
+   },
+   "hero": {
+    "aether": 100,
+    "dashing": false,
+    "dead": false,
+    "hp": 117,
+    "level": 5,
+    "maxHp": 117,
+    "points": 6,
+    "sliding": false,
+    "stats": {
+     "aetherRegen": 11.88,
+     "critChance": 0.02,
+     "critMult": 2,
+     "dashCd": 0.6900000000000001,
+     "dashCharges": 1,
+     "dropMult": 1.05,
+     "emberTrail": false,
+     "glimMult": 1,
+     "hurtBoost": false,
+     "kindle": true,
+     "lightRadius": 220,
+     "maxAether": 100,
+     "maxHp": 117,
+     "moveSpeed": 190.8,
+     "pierce": 0,
+     "prism": false,
+     "resist": 0,
+     "secondWind": false,
+     "shotDmg": 10.44,
+     "shotRange": 360,
+     "shotRate": 6.2,
+     "shotSpeed": 520,
+     "shots": 1,
+     "skillCost": 40,
+     "skillHeal": 0,
+     "spread": 0,
+     "t": {},
+     "thorns": 0,
+     "windstep": false
+    },
+    "tx": 17,
+    "ty": 12,
+    "x": 688,
+    "xp": 70,
+    "y": 516.5
+   },
+   "input": {
+    "context": "game",
+    "device": "kbm"
+   },
+   "kindlings": {
+    "cinder": false,
+    "glass": false,
+    "root": true
+   },
+   "manual": true,
+   "mode": "playing",
+   "projectiles": 2,
+   "pz": {
+    "beams": 0,
+    "blocks": [],
+    "braziers": [],
+    "gates": [],
+    "mirrors": [],
+    "player": [
+     17,
+     12
+    ],
+    "runes": [],
+    "signals": {},
+    "solved": false,
+    "switches": []
+   },
+   "quests": {
+    "q_dark_lantern": {
+     "n": 0,
+     "state": "active",
+     "step": 0
+    }
+   },
+   "relics": {
+    "kindle": true,
+    "prism": false,
+    "windstep": false
+   },
+   "res": {
+    "core": 1,
+    "glass": 0,
+    "glim": 25,
+    "keys": {
+     "cinderforge": 0,
+     "glimmerdeep": 0,
+     "hearthglade": 0,
+     "hollow": 0,
+     "thornwood": 0
+    },
+    "ore": 0,
+    "resin": 4
+   },
+   "ring": {
+    "active": null,
+    "best": 0,
+    "wins": 0
+   },
+   "room": {
+    "cleared": true,
+    "id": "tw_08",
+    "sealed": false,
+    "solved": false,
+    "visit": 1
+   },
+   "scene": "play",
+   "telegraphs": 0,
+   "ui": {
+    "banner": null,
+    "bannerH": 0,
+    "editing": null,
+    "focused": null,
+    "held": [],
+    "modal": false,
+    "open": [
+     "hud"
+    ],
+    "pausing": false,
+    "toastY": [
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "toasts": [
+     "You carry the Kindling of Root.",
+     "Level 4. A point to spend in the journal.",
+     "Level 5. A point to spend in the journal.",
+     "Written in the journal: Orla Mossbeck"
+    ],
+    "top": "hud",
+    "widgets": []
+   }
+  }
+ }
+}

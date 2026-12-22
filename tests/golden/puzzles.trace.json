@@ -1,0 +1,433 @@
+{
+ "scenario": "puzzles",
+ "about": "two stored proofs from tests/solutions replayed with real controls: hg_03, and tw_02 with its eleven block pushes",
+ "every": 60,
+ "checkpoints": [
+  {"frame":4,"label":"hg_03","changed":{"camera":"f25069ac","cutscene":"2f7175ab","enemies":"741638a5","g.codex":"741638a5","g.difficulty":"cf086a2b","g.flags":"035ea37e","g.gear":"a3726eed","g.hero":"e7cff387","g.hubVisits":"350ca8af","g.kindlings":"352de87d","g.meta":"e46a8438","g.moths":"741638a5","g.pos":"3e2d050f","g.quests":"4868faaa","g.relics":"cc94a242","g.res":"88a694df","g.respawn":"f9fc7d39","g.ring":"10abb1ec","g.rngSeed":"360caa42","g.rooms":"741638a5","g.slot":"350ca8af","g.tally":"ebef90fb","g.v":"340ca71c","g.waystones":"741638a5","hero":"62b0b2fa","neutrals":"741638a5","rev":"310ca263","rng":"e2131e41","sound":"b9b26675","view.boss":"77074ba4","view.cutscene":"77074ba4","view.dialogue":"809e7ea8","view.enemies":"741638a5","view.flags":"035ea37e","view.frame":"310ca263","view.gear":"a3726eed","view.hero":"5b3d6e91","view.input":"d90bd19e","view.kindlings":"352de87d","view.manual":"4db211e5","view.mode":"16882615","view.projectiles":"350ca8af","view.pz":"c730cd5d","view.quests":"3bcbb1c1","view.relics":"cc94a242","view.res":"88a694df","view.ring":"93efd7f7","view.room":"a939d770","view.scene":"056a32b3","view.telegraphs":"350ca8af","view.ui":"d9c91cba"}},
+  {"frame":60,"label":"","changed":{"g.tally":"2f4d49b7","hero":"bf4f5d24","rng":"01f0f91a","view.frame":"15e8e23b","view.hero":"ad5aaf45","view.pz":"2a8f2701"}},
+  {"frame":120,"label":"","changed":{"g.tally":"b3a43970","hero":"fc3e30d0","rng":"b6500e28","view.frame":"733864ae","view.hero":"89aaeb26","view.pz":"18ba6eac"}},
+  {"frame":180,"label":"","changed":{"g.tally":"238ecb62","hero":"c4897816","rng":"d69cafbc","view.frame":"f71f9c94","view.hero":"12c45b35","view.pz":"1c7367b2"}},
+  {"frame":240,"label":"","changed":{"g.tally":"d50f660c","hero":"40bf2abe","rng":"3d70ca37","view.frame":"2bdd6db9","view.hero":"a1678757","view.pz":"251fc883"}},
+  {"frame":300,"label":"","changed":{"g.tally":"3bbf80ab","hero":"858a1b18","rng":"2fc3724a","view.frame":"454ff132","view.hero":"15281d02","view.pz":"4ee1b8fc"}},
+  {"frame":360,"label":"","changed":{"g.tally":"ff27522e","hero":"e494440a","rng":"e81f3321","view.frame":"d1554ac4","view.hero":"4a45c96f","view.pz":"1136f818"}},
+  {"frame":420,"label":"","changed":{"g.tally":"4a291018","hero":"fb5a0b54","rng":"70c33c1c","view.frame":"9e2b78c9","view.hero":"3784e583","view.pz":"05dc7659"}},
+  {"frame":480,"label":"","changed":{"g.tally":"eea92b26","hero":"a92da1bc","rng":"6c704ddb","view.frame":"1a4440e3","view.hero":"246f0fdf","view.pz":"1d53ad5a"}},
+  {"frame":540,"label":"","changed":{"g.tally":"8b8b1212","hero":"9a786be4","rng":"32b8e2a6","view.frame":"c3a28c54","view.hero":"bde964a9","view.pz":"aa690984"}},
+  {"frame":600,"label":"","changed":{"g.flags":"ea7e8267","g.tally":"1481b7b0","hero":"1dc2d2ff","rev":"320ca3f6","rng":"b1134a60","view.flags":"ea7e8267","view.frame":"889bd751","view.hero":"a3684611","view.pz":"35f649d5","view.room":"e363d045"}},
+  {"frame":641,"label":"hg_03 solved","changed":{"g.tally":"0723c283","rng":"6e9a14c2","view.frame":"7fa65682"}},
+  {"frame":645,"label":"tw_02","changed":{"g.flags":"291d9049","g.pos":"687232cc","g.tally":"ebef90fb","hero":"1afddbe8","rev":"1ceb2bd7","rng":"a05ededc","sound":"e61ae0a9","view.flags":"291d9049","view.frame":"7ba65036","view.hero":"b9ff6dae","view.pz":"937bfffa","view.room":"bd3bf3d7","view.ui":"cd16ccbc"}},
+  {"frame":660,"label":"","changed":{"g.tally":"40258fab","hero":"2fa76ee2","rng":"802de3f8","view.frame":"8caae827","view.hero":"9a285a93","view.pz":"4f4fc8ab"}},
+  {"frame":720,"label":"","changed":{"g.tally":"2a13b344","hero":"447d0eb6","rng":"bdee57ef","view.frame":"1cc2def4","view.hero":"08c3bb3b","view.pz":"be99e7aa"}},
+  {"frame":780,"label":"","changed":{"g.tally":"64e909c8","hero":"66d2f81d","rng":"0f0fa293","view.frame":"98dba70e","view.hero":"b765deff","view.pz":"15dab412"}},
+  {"frame":840,"label":"","changed":{"g.tally":"a312d495","hero":"4ab88b49","rng":"5b67a8fb","view.frame":"c59585bb","view.hero":"0e2e7d3a","view.pz":"80f7ad64"}},
+  {"frame":900,"label":"","changed":{"g.tally":"4fa9436c","hero":"99a368f7","rng":"0e3bfaae","view.frame":"ddcad4b4","view.hero":"15ff9649","view.pz":"05d06e27","view.ui":"d9c91cba"}},
+  {"frame":960,"label":"","changed":{"g.tally":"5ae3648d","hero":"310ee5fa","rng":"3ac049dd","view.frame":"51c57b22","view.hero":"a9c290ca","view.pz":"5dbd2f56"}},
+  {"frame":1020,"label":"","changed":{"g.tally":"02693955","hero":"dfc48970","rng":"75724137","view.frame":"8e9cf1f6","view.hero":"79c5ab67","view.pz":"4e71a6c4"}},
+  {"frame":1080,"label":"","changed":{"g.tally":"28723101","hero":"b92e37dd","rng":"ef9e1b90","view.frame":"12ab394c","view.hero":"7ff96aeb","view.pz":"a3f1e038"}},
+  {"frame":1140,"label":"","changed":{"g.tally":"5e603bac","hero":"06c53323","rng":"d32cad05","view.frame":"0925474b","view.hero":"e201ac17","view.pz":"29fdeeae"}},
+  {"frame":1200,"label":"","changed":{"g.tally":"cc357c79","hero":"24ef8a59","rng":"52fd6609","view.frame":"ffc664ba","view.hero":"085a966d","view.pz":"fba40379"}},
+  {"frame":1260,"label":"","changed":{"g.tally":"1a9b6ae2","hero":"c10a5572","rng":"30fd30c6","view.frame":"6bcb8bec","view.hero":"d812c983","view.pz":"00ec9fdc"}},
+  {"frame":1320,"label":"","changed":{"g.tally":"31c4b4db","hero":"fd640d32","rng":"de02c8b9","view.frame":"ea62f217","view.hero":"76b3cd83","view.pz":"a6e89518"}},
+  {"frame":1380,"label":"","changed":{"g.tally":"cb0cedbe","hero":"e58871b0","rng":"8276dc80","view.frame":"6e4a29fd","view.hero":"37ae679a","view.pz":"d788ca83"}},
+  {"frame":1440,"label":"","changed":{"g.tally":"a00d7231","hero":"d372ee26","rng":"50635c33","view.frame":"5e18cd7c","view.hero":"81cafc1d","view.pz":"3f930d6e"}},
+  {"frame":1500,"label":"","changed":{"g.tally":"fee72c05","hero":"f489a0be","rng":"5b590b7d","view.frame":"45e37e83","view.hero":"8cd974d3","view.pz":"70581617"}},
+  {"frame":1560,"label":"","changed":{"g.tally":"2b1b7a4a","hero":"5a36dbe5","rng":"8c1a8d1f","view.frame":"d1e8d815","view.hero":"8b0c5297","view.pz":"875e900e"}},
+  {"frame":1620,"label":"","changed":{"g.tally":"a142c3fe","hero":"471d2efa","rng":"f8b688a6","view.frame":"b876549c","view.hero":"953590b5","view.pz":"09ecf2dd"}},
+  {"frame":1680,"label":"","changed":{"g.tally":"24eea61a","hero":"34198868","rng":"acf7e48d","view.frame":"b46743c6","view.hero":"28f975ff","view.pz":"a7d43a69"}},
+  {"frame":1740,"label":"","changed":{"g.tally":"27c21e0a","hero":"e52e1c4d","rng":"5061197e","view.frame":"3acd19bd","view.hero":"3ff2ca1b","view.pz":"a1797d85"}},
+  {"frame":1800,"label":"","changed":{"g.tally":"e3975309","hero":"6e9443c1","rng":"5d15629c","view.frame":"aac3962c","view.hero":"da96dc72","view.pz":"3182e370"}},
+  {"frame":1860,"label":"","changed":{"g.tally":"e5a6839e","hero":"82b376f1","rng":"ffcebe58","view.frame":"3ebe6efa","view.hero":"35961383","view.pz":"05caf753"}},
+  {"frame":1920,"label":"","changed":{"g.tally":"03da49b2","hero":"73b12ab7","rng":"fe1796e4","view.frame":"9d55a2c5","view.hero":"88568efd","view.pz":"9ee2b1de"}},
+  {"frame":1980,"label":"","changed":{"g.tally":"46a6ed64","hero":"4af89350","rng":"b54ccca5","view.frame":"19475b6f","view.hero":"542c4afc","view.pz":"e4c295a5"}},
+  {"frame":2040,"label":"","changed":{"g.tally":"709b4ad5","hero":"3d76ec40","rng":"a06aaafb","view.frame":"3a24b6f3","view.hero":"49114e51","view.pz":"c3868b3c"}},
+  {"frame":2100,"label":"","changed":{"g.tally":"8ed05896","hero":"e33f1361","rng":"7c0e5887","view.frame":"53973a6c","view.hero":"50f1ed5a","view.pz":"28292b23"}},
+  {"frame":2160,"label":"","changed":{"g.tally":"105a7a65","hero":"0e72ca01","rng":"e96272a6","view.frame":"e792133a","view.hero":"fcc9e671","view.pz":"cd26bc87"}},
+  {"frame":2220,"label":"","changed":{"g.flags":"ab5d31da","g.tally":"a59af85c","hero":"e89a3134","rev":"1deb2d6a","rng":"88979604","view.flags":"ab5d31da","view.frame":"1c4fe45f","view.hero":"46c481d8","view.pz":"dc49129d","view.room":"63da52e4"}},
+  {"frame":2248,"label":"tw_02 solved","changed":{"g.tally":"9a63e22d","rng":"d7eb9e29","view.frame":"a041a9a1"}},
+  {"frame":2248,"label":"end","changed":{}}
+ ],
+ "errors": [],
+ "final": {
+  "camera": {
+   "busy": false,
+   "rot": 0,
+   "sx": 480,
+   "sy": 280,
+   "trauma": 0,
+   "x": 480,
+   "y": 280,
+   "zoom": 1
+  },
+  "cutscene": {
+   "active": null,
+   "actors": [],
+   "caption": null,
+   "hold": 0,
+   "panel": null,
+   "queued": 0,
+   "step": -1,
+   "steps": 0,
+   "sub": null,
+   "title": null
+  },
+  "enemies": [],
+  "g": {
+   "codex": [],
+   "difficulty": "adventure",
+   "flags": [
+    "tw_02.solved",
+    "visited.tw_02"
+   ],
+   "gear": {
+    "focus": 1,
+    "greaves": 1,
+    "lantern": 1,
+    "mantle": 1
+   },
+   "hero": {
+    "aether": 100,
+    "attrs": {
+     "focus": 4,
+     "luck": 1,
+     "might": 2,
+     "swift": 2,
+     "vigor": 1
+    },
+    "boon": "kindled_heart",
+    "cls": "emberwright",
+    "hearts": 0,
+    "hp": 1000000000,
+    "level": 1,
+    "look": {
+     "cloak": 0,
+     "hair": 0,
+     "skin": 0,
+     "style": 0
+    },
+    "name": "Warden",
+    "points": 4,
+    "talents": [],
+    "xp": 0
+   },
+   "hubVisits": 0,
+   "kindlings": {
+    "cinder": false,
+    "glass": false,
+    "root": false
+   },
+   "meta": {
+    "build": "",
+    "kind": "auto",
+    "savedAt": 0
+   },
+   "moths": [],
+   "pos": {
+    "room": "tw_02",
+    "spawn": "default"
+   },
+   "quests": [
+    [
+     "q_dark_lantern",
+     {
+      "n": 0,
+      "s": 1,
+      "step": 0
+     }
+    ]
+   ],
+   "relics": {
+    "kindle": false,
+    "prism": false,
+    "windstep": false
+   },
+   "res": {
+    "core": 0,
+    "glass": 0,
+    "glim": 0,
+    "keys": {
+     "cinderforge": 0,
+     "glimmerdeep": 0,
+     "hearthglade": 0,
+     "hollow": 0,
+     "thornwood": 0
+    },
+    "ore": 0,
+    "resin": 0
+   },
+   "respawn": {
+    "room": "hg_01",
+    "spawn": "default"
+   },
+   "ring": {
+    "best": 0,
+    "wins": 0
+   },
+   "rngSeed": 3,
+   "rooms": [],
+   "slot": 0,
+   "tally": {
+    "deaths": 0,
+    "kills": 0,
+    "time": 26.783333333333093
+   },
+   "v": 1,
+   "waystones": []
+  },
+  "hero": {
+   "aether": 100,
+   "asleep": false,
+   "boss": false,
+   "burnDps": 0,
+   "burnT": 0,
+   "burnTick": 0,
+   "cd": null,
+   "contactT": 0,
+   "cullR": 0,
+   "dashCd": 0,
+   "dashCharges": 1,
+   "data": null,
+   "dead": false,
+   "elite": false,
+   "facing": -2.957293546332291,
+   "flash": 0,
+   "group": null,
+   "hidden": false,
+   "homeX": 0,
+   "homeY": 0,
+   "hp": 117,
+   "hurtT": 0,
+   "id": 1,
+   "invuln": 0,
+   "kbx": 0,
+   "kby": 0,
+   "kind": "hero",
+   "light": {
+    "color": "#ffc247",
+    "flicker": 0.05,
+    "i": 1.8,
+    "r": 220
+   },
+   "mass": 1,
+   "maxHp": 117,
+   "move": "walk",
+   "mult": 1,
+   "owner": null,
+   "part": false,
+   "px": 697.3706558267727,
+   "py": 140,
+   "r": 12,
+   "removed": false,
+   "rx": 460,
+   "ry": 500,
+   "scale": 1,
+   "shadow": 11,
+   "share": false,
+   "slowK": 1,
+   "slowT": 0,
+   "sortBias": 0,
+   "spawning": 0,
+   "state": "",
+   "stun": 0,
+   "t": 0,
+   "team": "hero",
+   "vx": 0,
+   "vy": 0,
+   "x": 697.3706558267727,
+   "y": 140,
+   "z": 0
+  },
+  "neutrals": [],
+  "rev": 12,
+  "rng": {
+   "fx": 1171752955,
+   "game": 2387695416
+  },
+  "sound": {
+   "ambience": "forest",
+   "music": "thornwood",
+   "unlocked": false
+  },
+  "view": {
+   "boss": null,
+   "cutscene": null,
+   "dialogue": {
+    "active": false,
+    "choiceIndex": 0,
+    "choices": null,
+    "done": false,
+    "id": null,
+    "index": -1,
+    "npc": null,
+    "shown": 0,
+    "speaker": "",
+    "speakerId": "",
+    "text": ""
+   },
+   "enemies": [],
+   "flags": [
+    "tw_02.solved",
+    "visited.tw_02"
+   ],
+   "frame": 2248,
+   "gear": {
+    "focus": 1,
+    "greaves": 1,
+    "lantern": 1,
+    "mantle": 1
+   },
+   "hero": {
+    "aether": 100,
+    "dashing": false,
+    "dead": false,
+    "hp": 117,
+    "level": 1,
+    "maxHp": 117,
+    "points": 4,
+    "sliding": false,
+    "stats": {
+     "aetherRegen": 11.88,
+     "critChance": 0.02,
+     "critMult": 2,
+     "dashCd": 0.6900000000000001,
+     "dashCharges": 1,
+     "dropMult": 1.05,
+     "emberTrail": false,
+     "glimMult": 1,
+     "hurtBoost": false,
+     "kindle": false,
+     "lightRadius": 220,
+     "maxAether": 100,
+     "maxHp": 117,
+     "moveSpeed": 190.8,
+     "pierce": 0,
+     "prism": false,
+     "resist": 0,
+     "secondWind": false,
+     "shotDmg": 10.44,
+     "shotRange": 360,
+     "shotRate": 6.2,
+     "shotSpeed": 520,
+     "shots": 1,
+     "skillCost": 40,
+     "skillHeal": 0,
+     "spread": 0,
+     "t": {},
+     "thorns": 0,
+     "windstep": false
+    },
+    "tx": 17,
+    "ty": 3,
+    "x": 697.4,
+    "xp": 0,
+    "y": 140
+   },
+   "input": {
+    "context": "game",
+    "device": "kbm"
+   },
+   "kindlings": {
+    "cinder": false,
+    "glass": false,
+    "root": false
+   },
+   "manual": true,
+   "mode": "playing",
+   "projectiles": 0,
+   "pz": {
+    "beams": 0,
+    "blocks": [
+     {
+      "gone": false,
+      "x": 11,
+      "y": 4
+     },
+     {
+      "gone": false,
+      "x": 6,
+      "y": 3
+     }
+    ],
+    "braziers": [],
+    "gates": [
+     {
+      "open": true,
+      "x": 11,
+      "y": 1
+     },
+     {
+      "open": true,
+      "x": 12,
+      "y": 1
+     }
+    ],
+    "mirrors": [],
+    "player": [
+     17,
+     3
+    ],
+    "runes": [],
+    "signals": {
+     "A": true
+    },
+    "solved": true,
+    "switches": []
+   },
+   "quests": {
+    "q_dark_lantern": {
+     "n": 0,
+     "state": "active",
+     "step": 0
+    }
+   },
+   "relics": {
+    "kindle": false,
+    "prism": false,
+    "windstep": false
+   },
+   "res": {
+    "core": 0,
+    "glass": 0,
+    "glim": 0,
+    "keys": {
+     "cinderforge": 0,
+     "glimmerdeep": 0,
+     "hearthglade": 0,
+     "hollow": 0,
+     "thornwood": 0
+    },
+    "ore": 0,
+    "resin": 0
+   },
+   "ring": {
+    "active": null,
+    "best": 0,
+    "wins": 0
+   },
+   "room": {
+    "cleared": true,
+    "id": "tw_02",
+    "sealed": false,
+    "solved": true,
+    "visit": 1
+   },
+   "scene": "play",
+   "telegraphs": 0,
+   "ui": {
+    "banner": null,
+    "bannerH": 0,
+    "editing": null,
+    "focused": null,
+    "held": [],
+    "modal": false,
+    "open": [
+     "hud"
+    ],
+    "pausing": false,
+    "toastY": [],
+    "toasts": [],
+    "top": "hud",
+    "widgets": []
+   }
+  }
+ }
+}

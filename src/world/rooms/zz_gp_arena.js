@@ -1,0 +1,65 @@
+// Gameplay test arena (debug builds only): the twelve enemy kinds one wave each, then a wave of
+// elites. Walk into the middle to start. Used by tests/e2e/gameplay.fight.mjs and for screenshots.
+export default {
+  id: 'zz_gp_arena',
+  name: 'Gameplay Arena',
+  region: 'thornwood',
+  w: 26,
+  h: 16,
+  layout: [
+    '##########################',
+    '#........................#',
+    '#........................#',
+    '#........................#',
+    '#....##............##....#',
+    '#....##............##....#',
+    '#........................#',
+    '#........................#',
+    '#........................#',
+    '#........................#',
+    '#....##............##....#',
+    '#....##............##....#',
+    '#........................#',
+    '#........................#',
+    '#........................#',
+    '##########################',
+  ],
+  objects: [
+    {
+      type: 'waves',
+      trigger: [2, 2, 22, 12],
+      lock: true,
+      group: 'W',
+      waves: [
+        [
+          { kind: 'thornling', x: 20, y: 7 },
+          { kind: 'thornling', x: 20, y: 9 },
+        ],
+        [{ kind: 'spitter', x: 21, y: 8 }],
+        [{ kind: 'boar', x: 20, y: 8 }],
+        [
+          { kind: 'wisp', x: 21, y: 4 },
+          { kind: 'wisp', x: 21, y: 12 },
+        ],
+        [{ kind: 'bat', x: 20, y: 8 }],
+        [{ kind: 'shardback', x: 19, y: 8 }],
+        [{ kind: 'frostcaster', x: 21, y: 8 }],
+        [{ kind: 'imp', x: 21, y: 8 }],
+        [
+          { kind: 'hound', x: 21, y: 7 },
+          { kind: 'hound', x: 21, y: 9 },
+        ],
+        [{ kind: 'golem', x: 19, y: 8 }],
+        [{ kind: 'knight', x: 19, y: 8 }],
+        [{ kind: 'shade', x: 20, y: 8 }],
+        [
+          { kind: 'boar', x: 22, y: 3, elite: true },
+          { kind: 'imp', x: 21, y: 12, elite: true },
+        ],
+      ],
+    },
+  ],
+  spawns: { default: [3, 8] },
+  props: { dark: 0.2, weather: 'none' },
+  onEnter: null,
+};

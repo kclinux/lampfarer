@@ -1,0 +1,30 @@
+# What Prettier checks, and the files it must leave byte for byte, each with its reason (docs/STANDARDS.md 3).
+# The gate checks the tree that ships: the files at the root and the folders below. Every other folder of a checkout
+# (installed packages, build output, released builds, a local virtual environment) is not part
+# of the code base. Gitignore syntax: a folder pattern, then the folders taken back out of it
+# (https://prettier.io/docs/ignore, https://git-scm.com/docs/gitignore#_pattern_format).
+/*/
+!/src/
+!/tools/
+!/tests/
+!/types/
+!/docs/
+!/assets/
+!/.github/
+# Made by npm.
+package-lock.json
+# Hostile-input fixtures are deliberately malformed; reformatting would change what they test.
+tests/unit/fixtures/hostile/
+# Saved-game fixtures are exact bytes read back by the tests (each ends with a checksum of its own text).
+tests/unit/fixtures/*.wick.json
+tests/unit/fixtures/save-*.json
+# Written by tools/solve.mjs and tools/trace.mjs in their own layout; a hand or a formatter never edits them.
+tests/solutions/
+tests/golden/*.trace.json
+# The guide is written in the guide builder's own dialect (`:::` blocks, [[key]], {w=72}), read by
+# tools/build-guide.mjs. Prettier indents the `:::` closers inside lists and the built guide changes (checked).
+docs/guide/guide.md
+# Binary and checksum files.
+*.png
+*.sha256
+*.mp3

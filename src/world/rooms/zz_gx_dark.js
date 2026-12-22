@@ -1,0 +1,28 @@
+// gfx test room (debug builds only): a properly dark Glimmerdeep floor, to judge effects in the dark at 1x.
+export default {
+  id: 'zz_gx_dark',
+  name: 'Effect Yard: the dark',
+  region: 'glimmerdeep',
+  w: 24,
+  h: 14,
+  layout: [
+    '########################',
+    '#......................#',
+    '#......................#',
+    '#......................#',
+    '#......................#',
+    '#......................#',
+    '#......................#',
+    '#.......................',
+    '#......................#',
+    '#......................#',
+    '#,,,,,,,,,,,,,,,,,,,,,,#',
+    '#,,,,,,,,,,,,,,,,,,,,,,#',
+    '#,,,,,,,,,,,,,,,,,,,,,,#',
+    '########################',
+  ],
+  objects: [{ type: 'exit', x: 23, y: 7, w: 1, h: 1, to: 'zz_gx_pale', spawn: 'e' }],
+  spawns: { default: [1, 12], e: [22, 7] },
+  props: { dark: 0.6, weather: 'none' },
+  onEnter: null,
+};

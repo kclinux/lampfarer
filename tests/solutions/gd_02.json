@@ -1,0 +1,271 @@
+{
+ "room": "gd_02",
+ "shapeHash": "bc1326a3ec166577",
+ "by": "tools/solve.mjs",
+ "proofs": [
+  {
+   "spawn": "default",
+   "at": [
+    11,
+    12
+   ],
+   "relics": [],
+   "flags": [],
+   "actions": "w w w w w w n n e s e",
+   "stats": {
+    "actions": 11,
+    "pushes": 0,
+    "shots": 0,
+    "longestShot": 0,
+    "time": 2.75
+   },
+   "states": 18,
+   "slow15": true
+  },
+  {
+   "spawn": "default",
+   "at": [
+    11,
+    12
+   ],
+   "relics": [
+    "kindle",
+    "windstep",
+    "prism"
+   ],
+   "flags": [],
+   "actions": "w w w w w w n n e s e",
+   "stats": {
+    "actions": 11,
+    "pushes": 0,
+    "shots": 0,
+    "longestShot": 0,
+    "time": 2.75
+   },
+   "states": 18,
+   "slow15": true
+  },
+  {
+   "spawn": "n",
+   "at": [
+    11,
+    2
+   ],
+   "relics": [],
+   "flags": [],
+   "actions": "s e s s w w w w w w w w w w w w w w w w n n e s e",
+   "stats": {
+    "actions": 25,
+    "pushes": 0,
+    "shots": 0,
+    "longestShot": 0,
+    "time": 6.25
+   },
+   "states": 18,
+   "slow15": true
+  },
+  {
+   "spawn": "n",
+   "at": [
+    11,
+    2
+   ],
+   "relics": [
+    "kindle",
+    "windstep",
+    "prism"
+   ],
+   "flags": [],
+   "actions": "s e s s w w w w w w w w w w w w w w w w n n e s e",
+   "stats": {
+    "actions": 25,
+    "pushes": 0,
+    "shots": 0,
+    "longestShot": 0,
+    "time": 6.25
+   },
+   "states": 18,
+   "slow15": true
+  }
+ ],
+ "exits": [
+  {
+   "from": "spawn:default",
+   "base": null,
+   "to": "gd_01",
+   "at": [
+    11,
+    13
+   ],
+   "actions": "s"
+  },
+  {
+   "from": "spawn:default",
+   "base": null,
+   "to": "gd_03",
+   "at": [
+    11,
+    0
+   ],
+   "actions": "e e e e e e e e e e n n w n n n"
+  },
+  {
+   "from": "spawn:n",
+   "base": null,
+   "to": "gd_01",
+   "at": [
+    11,
+    13
+   ],
+   "actions": "s e s s w w w w w w w w w s"
+  },
+  {
+   "from": "spawn:n",
+   "base": null,
+   "to": "gd_03",
+   "at": [
+    11,
+    0
+   ],
+   "actions": "n n"
+  },
+  {
+   "from": "proof:default||",
+   "base": {
+    "spawn": "default",
+    "relics": [],
+    "flags": []
+   },
+   "to": "gd_01",
+   "at": [
+    11,
+    13
+   ],
+   "actions": "R s"
+  },
+  {
+   "from": "proof:default||",
+   "base": {
+    "spawn": "default",
+    "relics": [],
+    "flags": []
+   },
+   "to": "gd_03",
+   "at": [
+    11,
+    0
+   ],
+   "actions": "n w n n n"
+  },
+  {
+   "from": "proof:default|kindle+windstep+prism|",
+   "base": {
+    "spawn": "default",
+    "relics": [
+     "kindle",
+     "windstep",
+     "prism"
+    ],
+    "flags": []
+   },
+   "to": "gd_01",
+   "at": [
+    11,
+    13
+   ],
+   "actions": "R s"
+  },
+  {
+   "from": "proof:default|kindle+windstep+prism|",
+   "base": {
+    "spawn": "default",
+    "relics": [
+     "kindle",
+     "windstep",
+     "prism"
+    ],
+    "flags": []
+   },
+   "to": "gd_03",
+   "at": [
+    11,
+    0
+   ],
+   "actions": "n w n n n"
+  },
+  {
+   "from": "proof:n||",
+   "base": {
+    "spawn": "n",
+    "relics": [],
+    "flags": []
+   },
+   "to": "gd_01",
+   "at": [
+    11,
+    13
+   ],
+   "actions": "e s s w w w w w w w w w s"
+  },
+  {
+   "from": "proof:n||",
+   "base": {
+    "spawn": "n",
+    "relics": [],
+    "flags": []
+   },
+   "to": "gd_03",
+   "at": [
+    11,
+    0
+   ],
+   "actions": "R n n"
+  },
+  {
+   "from": "proof:n|kindle+windstep+prism|",
+   "base": {
+    "spawn": "n",
+    "relics": [
+     "kindle",
+     "windstep",
+     "prism"
+    ],
+    "flags": []
+   },
+   "to": "gd_01",
+   "at": [
+    11,
+    13
+   ],
+   "actions": "e s s w w w w w w w w w s"
+  },
+  {
+   "from": "proof:n|kindle+windstep+prism|",
+   "base": {
+    "spawn": "n",
+    "relics": [
+     "kindle",
+     "windstep",
+     "prism"
+    ],
+    "flags": []
+   },
+   "to": "gd_03",
+   "at": [
+    11,
+    0
+   ],
+   "actions": "R n n"
+  }
+ ],
+ "unstable": {
+  "method": "no emitter: no signal loop possible; entry and proof states checked",
+  "states": 72,
+  "found": 0
+ },
+ "quality": {
+  "blocks": 0,
+  "pushes": 0,
+  "longestShot": 0
+ }
+}

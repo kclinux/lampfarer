@@ -1,0 +1,46 @@
+// Cinderforge 1: FIGHT (teach). The foundry gate. Imps throw fire from range; hounds rush.
+// Lava pools split the floor so a fight is about where you stand. Secret: a moth on a one-tile
+// islet in the north-west lava pool (Windstep blink over one tile of lava).
+export default {
+  id: 'cf_01',
+  name: 'The Cinder Steps',
+  region: 'cinderforge',
+  w: 32,
+  h: 16,
+  layout: [
+    '################################',
+    '#TTTTTTTTTTTTTTTTTTTTTTTTTTTTTT#',
+    '#..,,...LLLLL.....T.....,,...TT#',
+    '#.......LLxLL.........n.....,TT#',
+    '#.......LLLLL....p.........,.TT#',
+    '#..T.........,,......T.........#',
+    '#......T.......LLL..............',
+    '...............LLL......T.......',
+    '.....n.........LLL.............#',
+    '#.......T...........,,....p....#',
+    '#..p.....,,,.......T.....LLL...#',
+    '#.....T..........,,......LLL.n.#',
+    '#T.......T.........T.........TT#',
+    '#TTT....,,,......,,,.......TTTT#',
+    '#TTTTTTTTTTTTTTTTTTTTTTTTTTTTTT#',
+    '################################',
+  ],
+  legend: {
+    n: { tile: 'floor', obj: { type: 'node', kind: 'ore' } },
+  },
+  objects: [
+    { type: 'exit', x: 0, y: 7, w: 1, h: 2, to: 'hg_02', spawn: 'e' },
+    { type: 'exit', x: 31, y: 6, w: 1, h: 2, to: 'cf_02', spawn: 'w' },
+    { type: 'moth', x: 10, y: 3, id: 'moth_cf_1' },
+    { type: 'tablet', x: 5, y: 3, codex: 'tab_cf_1' },
+    { type: 'sign', x: 3, y: 9, text: 'The Cinderforge. The Lampwrights cast their lenses here.' },
+    { type: 'enemy', kind: 'imp', x: 12, y: 7 },
+    { type: 'enemy', kind: 'imp', x: 25, y: 9 },
+    { type: 'enemy', kind: 'hound', x: 18, y: 10 },
+    { type: 'enemy', kind: 'hound', x: 11, y: 12 },
+  ],
+  spawns: { default: [1, 7], w: [1, 7], e: [30, 6] },
+  props: { dark: 0.3, music: 'cinderforge', ambience: 'forge', weather: 'embers' },
+  onEnter: null,
+  map: [0, 3],
+};

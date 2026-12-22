@@ -1,0 +1,487 @@
+{
+ "scenario": "cutscene",
+ "about": "the opening scene played to its end without a skip, then the arrival scene skipped part way",
+ "every": 60,
+ "checkpoints": [
+  {"frame":60,"label":"","changed":{"camera":"c5a44c6e","cutscene":"ead3cc68","enemies":"741638a5","g.codex":"741638a5","g.difficulty":"cf086a2b","g.flags":"18968ff8","g.gear":"a3726eed","g.hero":"e7cff387","g.hubVisits":"350ca8af","g.kindlings":"352de87d","g.meta":"e46a8438","g.moths":"741638a5","g.pos":"f9fc7d39","g.quests":"4868faaa","g.relics":"cc94a242","g.res":"88a694df","g.respawn":"f9fc7d39","g.ring":"10abb1ec","g.rngSeed":"340ca71c","g.rooms":"741638a5","g.slot":"350ca8af","g.tally":"4fa77e54","g.v":"340ca71c","g.waystones":"741638a5","hero":"7cfe4b87","neutrals":"741638a5","rev":"310ca263","rng":"764b1ff7","sound":"40c1ee14","view.boss":"77074ba4","view.cutscene":"3d2e8a3c","view.dialogue":"809e7ea8","view.enemies":"741638a5","view.flags":"18968ff8","view.frame":"15e8e23b","view.gear":"a3726eed","view.hero":"762e3553","view.input":"319fec10","view.kindlings":"352de87d","view.manual":"4db211e5","view.mode":"c27702d9","view.projectiles":"350ca8af","view.pz":"1b5b5db7","view.quests":"3bcbb1c1","view.relics":"cc94a242","view.res":"88a694df","view.ring":"93efd7f7","view.room":"be6cc16a","view.scene":"056a32b3","view.telegraphs":"350ca8af","view.ui":"61dcc2c1"}},
+  {"frame":120,"label":"","changed":{"rng":"d770e1df","view.frame":"733864ae"}},
+  {"frame":180,"label":"","changed":{"rng":"856bb37f","view.frame":"f71f9c94"}},
+  {"frame":240,"label":"","changed":{"rng":"45de4fcc","view.frame":"2bdd6db9"}},
+  {"frame":300,"label":"","changed":{"cutscene":"c3717a56","rng":"e7d02f58","view.frame":"454ff132"}},
+  {"frame":360,"label":"","changed":{"rng":"a2e29fc1","view.frame":"d1554ac4"}},
+  {"frame":420,"label":"","changed":{"rng":"965282be","view.frame":"9e2b78c9"}},
+  {"frame":480,"label":"","changed":{"rng":"25505a8c","view.frame":"1a4440e3"}},
+  {"frame":540,"label":"","changed":{"rng":"65051154","view.frame":"c3a28c54"}},
+  {"frame":600,"label":"","changed":{"cutscene":"db5c6358","rng":"22ff632f","view.frame":"889bd751"}},
+  {"frame":660,"label":"","changed":{"cutscene":"a1a015d1","rng":"9c5737e9","view.frame":"8caae827"}},
+  {"frame":720,"label":"","changed":{"rng":"069b5085","view.frame":"1cc2def4"}},
+  {"frame":780,"label":"","changed":{"rng":"202ee49e","view.frame":"98dba70e"}},
+  {"frame":840,"label":"","changed":{"rng":"7f903388","view.frame":"c59585bb"}},
+  {"frame":900,"label":"","changed":{"cutscene":"61c79ca9","rng":"750cdbad","view.frame":"ddcad4b4"}},
+  {"frame":960,"label":"","changed":{"rng":"bfbd2267","view.frame":"51c57b22"}},
+  {"frame":1020,"label":"","changed":{"rng":"970e34b5","view.frame":"8e9cf1f6"}},
+  {"frame":1080,"label":"","changed":{"rng":"5e0fa419","view.frame":"12ab394c"}},
+  {"frame":1140,"label":"","changed":{"rng":"7e29cff0","view.frame":"0925474b"}},
+  {"frame":1200,"label":"","changed":{"rng":"09710460","view.frame":"ffc664ba"}},
+  {"frame":1260,"label":"","changed":{"cutscene":"be79c475","rng":"76e7052f","view.frame":"6bcb8bec"}},
+  {"frame":1320,"label":"","changed":{"rng":"841535c5","view.frame":"ea62f217"}},
+  {"frame":1380,"label":"","changed":{"rng":"5a5a438a","view.frame":"6e4a29fd"}},
+  {"frame":1440,"label":"","changed":{"rng":"79246814","view.frame":"5e18cd7c"}},
+  {"frame":1500,"label":"","changed":{"rng":"2a91c6d8","view.frame":"45e37e83"}},
+  {"frame":1560,"label":"","changed":{"cutscene":"2ec05935","rng":"2073465b","view.frame":"d1e8d815"}},
+  {"frame":1620,"label":"","changed":{"rng":"782088f2","view.frame":"b876549c"}},
+  {"frame":1680,"label":"","changed":{"rng":"5604a69c","view.frame":"b46743c6"}},
+  {"frame":1740,"label":"","changed":{"rng":"5f08aa47","view.frame":"3acd19bd"}},
+  {"frame":1800,"label":"","changed":{"rng":"e9f71a3e","view.frame":"aac3962c"}},
+  {"frame":1860,"label":"","changed":{"cutscene":"eb5b7b70","rng":"1282feb7","view.frame":"3ebe6efa"}},
+  {"frame":1920,"label":"","changed":{"cutscene":"ae9679cc","rng":"e781347e","view.frame":"9d55a2c5"}},
+  {"frame":1980,"label":"","changed":{"rng":"c606e991","view.frame":"19475b6f"}},
+  {"frame":2040,"label":"","changed":{"rng":"6595d2ec","view.frame":"3a24b6f3"}},
+  {"frame":2100,"label":"","changed":{"rng":"49076629","view.frame":"53973a6c"}},
+  {"frame":2160,"label":"","changed":{"rng":"d6a89944","view.frame":"e792133a"}},
+  {"frame":2220,"label":"","changed":{"cutscene":"d93284d3","rng":"9bfeba2f","view.frame":"1c4fe45f"}},
+  {"frame":2280,"label":"","changed":{"rng":"9c159338","view.frame":"205ef535"}},
+  {"frame":2340,"label":"","changed":{"rng":"69dade95","view.frame":"29bdd7c6"}},
+  {"frame":2400,"label":"","changed":{"cutscene":"7c35a2c7","rng":"0af81725","view.frame":"96936eab"}},
+  {"frame":2460,"label":"","changed":{"cutscene":"5dfaf241","rng":"adc417fb","view.frame":"2298c83d"}},
+  {"frame":2520,"label":"","changed":{"rng":"9037d3fd","view.frame":"a4016212"}},
+  {"frame":2580,"label":"","changed":{"rng":"dad560de","view.frame":"a81072e8"}},
+  {"frame":2640,"label":"","changed":{"rng":"9b54f8b1","view.frame":"6d09bde5"}},
+  {"frame":2700,"label":"","changed":{"rng":"701ec736","view.frame":"7668a076"}},
+  {"frame":2760,"label":"","changed":{"rng":"5bb0386d","view.frame":"72598fa0"}},
+  {"frame":2820,"label":"","changed":{"rng":"94151030","view.frame":"bdfd7b9d"}},
+  {"frame":2880,"label":"","changed":{"cutscene":"a5471309","rng":"a6cc69a2","view.frame":"3a1643b7"}},
+  {"frame":2940,"label":"","changed":{"cutscene":"9ce1acc3","rng":"2b09b0df","view.frame":"33618560"}},
+  {"frame":3000,"label":"","changed":{"rng":"8b2ab50b","view.frame":"1ed86626"}},
+  {"frame":3060,"label":"","changed":{"rng":"5f5460b0","view.frame":"9aca1ed0"}},
+  {"frame":3120,"label":"","changed":{"rng":"d43871b8","view.frame":"0ab22803"}},
+  {"frame":3180,"label":"","changed":{"cutscene":"bb8a298e","rng":"16b2d2eb","view.frame":"8e995fe9"}},
+  {"frame":3240,"label":"","changed":{"rng":"b7625b66","view.frame":"d9b3b5d4"}},
+  {"frame":3300,"label":"","changed":{"rng":"b5b08a37","view.frame":"c041325b"}},
+  {"frame":3360,"label":"","changed":{"rng":"5d3ab159","view.frame":"4c468bed"}},
+  {"frame":3420,"label":"","changed":{"rng":"1710b082","view.frame":"4f5c8aa0"}},
+  {"frame":3480,"label":"","changed":{"cutscene":"2830094e","rng":"a2588a62","view.frame":"eb75851a"}},
+  {"frame":3540,"label":"","changed":{"rng":"0725c899","view.frame":"41ee9739"}},
+  {"frame":3600,"label":"","changed":{"rng":"13ed6898","view.frame":"7d44fe1c"}},
+  {"frame":3660,"label":"","changed":{"cutscene":"08bb3349","rng":"55015b14","view.frame":"113fd6ea"}},
+  {"frame":3720,"label":"","changed":{"rng":"7ad0f8ff","view.frame":"6fd70ab5"}},
+  {"frame":3780,"label":"","changed":{"rng":"6949b404","view.frame":"6bc7f9df"}},
+  {"frame":3840,"label":"","changed":{"rng":"80288ca4","view.frame":"1ef2955a"}},
+  {"frame":3900,"label":"","changed":{"rng":"18741191","view.frame":"75449809"}},
+  {"frame":3960,"label":"","changed":{"rng":"da25eaca","view.frame":"f952df5f"}},
+  {"frame":4020,"label":"","changed":{"cutscene":"97ee6e3f","rng":"9d5493db","view.frame":"40a33123"}},
+  {"frame":4080,"label":"","changed":{"rng":"81d3f711","view.frame":"c48a6909"}},
+  {"frame":4140,"label":"","changed":{"rng":"ce0b2234","view.frame":"ddfcec82"}},
+  {"frame":4200,"label":"","changed":{"rng":"cbdce163","view.frame":"f76f6ffb"}},
+  {"frame":4260,"label":"","changed":{"rng":"392cde7b","view.frame":"0374000d"}},
+  {"frame":4311,"label":"arrival","changed":{"cutscene":"9943981c","g.flags":"a4f99cff","rev":"300ca0d0","rng":"5e8e195d","sound":"b9b26675","view.cutscene":"922950c9","view.flags":"a4f99cff","view.frame":"7c9d1bc6"}},
+  {"frame":4320,"label":"","changed":{"rng":"adc3d28d","view.frame":"839f6562"}},
+  {"frame":4380,"label":"","changed":{"camera":"555acf8d","cutscene":"0a1effcb","rng":"a0f6f9e6","view.frame":"87ae7638"}},
+  {"frame":4440,"label":"","changed":{"camera":"9ce5fd64","rng":"ccb3fef7","view.frame":"77dfa059"}},
+  {"frame":4500,"label":"","changed":{"camera":"552e0527","cutscene":"39733410","rng":"1955116c","view.frame":"915223d2"}},
+  {"frame":4560,"label":"","changed":{"rng":"ef103db1","view.frame":"9d56b3e4"}},
+  {"frame":4611,"label":"skipped","changed":{"camera":"c5a44c6e","cutscene":"2f7175ab","g.flags":"13d92de9","rev":"320ca3f6","rng":"636a4c68","view.cutscene":"77074ba4","view.flags":"13d92de9","view.frame":"ae0791f1","view.input":"d90bd19e","view.mode":"16882615","view.ui":"d9c91cba"}},
+  {"frame":4620,"label":"","changed":{"g.codex":"be4dc1a3","g.quests":"8b4a7177","g.tally":"46835fba","hero":"b4ca8f3d","rev":"17eb23f8","rng":"db459790","view.frame":"a7054855","view.quests":"fd438207","view.ui":"c592ba2a"}},
+  {"frame":4641,"label":"end","changed":{"g.tally":"f070adf3","rng":"bdf83334","view.frame":"19ffed30"}}
+ ],
+ "errors": [],
+ "final": {
+  "camera": {
+   "busy": false,
+   "rot": 0,
+   "sx": 700,
+   "sy": 610,
+   "trauma": 0,
+   "x": 700,
+   "y": 610,
+   "zoom": 1
+  },
+  "cutscene": {
+   "active": null,
+   "actors": [],
+   "caption": null,
+   "hold": 0,
+   "panel": null,
+   "queued": 0,
+   "step": -1,
+   "steps": 0,
+   "sub": null,
+   "title": null
+  },
+  "enemies": [],
+  "g": {
+   "codex": [
+    "cx_everwick",
+    "cx_gloam",
+    "cx_maren",
+    "cx_oathstone",
+    "cx_wardens"
+   ],
+   "difficulty": "adventure",
+   "flags": [
+    "cs.cs_arrival",
+    "cs.cs_intro",
+    "met_maren",
+    "visited.hg_01"
+   ],
+   "gear": {
+    "focus": 1,
+    "greaves": 1,
+    "lantern": 1,
+    "mantle": 1
+   },
+   "hero": {
+    "aether": 100,
+    "attrs": {
+     "focus": 4,
+     "luck": 1,
+     "might": 2,
+     "swift": 2,
+     "vigor": 1
+    },
+    "boon": "kindled_heart",
+    "cls": "emberwright",
+    "hearts": 0,
+    "hp": 1000000000,
+    "level": 1,
+    "look": {
+     "cloak": 0,
+     "hair": 0,
+     "skin": 0,
+     "style": 0
+    },
+    "name": "Warden",
+    "points": 4,
+    "talents": [],
+    "xp": 0
+   },
+   "hubVisits": 0,
+   "kindlings": {
+    "cinder": false,
+    "glass": false,
+    "root": false
+   },
+   "meta": {
+    "build": "",
+    "kind": "auto",
+    "savedAt": 0
+   },
+   "moths": [],
+   "pos": {
+    "room": "hg_01",
+    "spawn": "default"
+   },
+   "quests": [
+    [
+     "q_dark_lantern",
+     {
+      "n": 0,
+      "s": 1,
+      "step": 1
+     }
+    ],
+    [
+     "q_root",
+     {
+      "n": 0,
+      "s": 1,
+      "step": 0
+     }
+    ]
+   ],
+   "relics": {
+    "kindle": false,
+    "prism": false,
+    "windstep": false
+   },
+   "res": {
+    "core": 0,
+    "glass": 0,
+    "glim": 0,
+    "keys": {
+     "cinderforge": 0,
+     "glimmerdeep": 0,
+     "hearthglade": 0,
+     "hollow": 0,
+     "thornwood": 0
+    },
+    "ore": 0,
+    "resin": 0
+   },
+   "respawn": {
+    "room": "hg_01",
+    "spawn": "default"
+   },
+   "ring": {
+    "best": 0,
+    "wins": 0
+   },
+   "rngSeed": 1,
+   "rooms": [],
+   "slot": 0,
+   "tally": {
+    "deaths": 0,
+    "kills": 0,
+    "time": 0.49999999999999994
+   },
+   "v": 1,
+   "waystones": []
+  },
+  "hero": {
+   "aether": 100,
+   "asleep": false,
+   "boss": false,
+   "burnDps": 0,
+   "burnT": 0,
+   "burnTick": 0,
+   "cd": null,
+   "contactT": 0,
+   "cullR": 0,
+   "dashCd": 0,
+   "dashCharges": 1,
+   "data": null,
+   "dead": false,
+   "elite": false,
+   "facing": -2.6135182051634334,
+   "flash": 0,
+   "group": null,
+   "hidden": false,
+   "homeX": 0,
+   "homeY": 0,
+   "hp": 117,
+   "hurtT": 0,
+   "id": 1,
+   "invuln": 0,
+   "kbx": 0,
+   "kby": 0,
+   "kind": "hero",
+   "light": {
+    "color": "#ffc247",
+    "flicker": 0.05,
+    "i": 1.8,
+    "r": 220
+   },
+   "mass": 1,
+   "maxHp": 117,
+   "move": "walk",
+   "mult": 1,
+   "owner": null,
+   "part": false,
+   "px": 700,
+   "py": 620,
+   "r": 12,
+   "removed": false,
+   "rx": 700,
+   "ry": 620,
+   "scale": 1,
+   "shadow": 11,
+   "share": false,
+   "slowK": 1,
+   "slowT": 0,
+   "sortBias": 0,
+   "spawning": 0,
+   "state": "",
+   "stun": 0,
+   "t": 0,
+   "team": "hero",
+   "vx": 0,
+   "vy": 0,
+   "x": 700,
+   "y": 620,
+   "z": 0
+  },
+  "neutrals": [],
+  "rev": 14,
+  "rng": {
+   "fx": 3379389650,
+   "game": 2345718039
+  },
+  "sound": {
+   "ambience": "village",
+   "music": "hearthglade",
+   "unlocked": false
+  },
+  "view": {
+   "boss": null,
+   "cutscene": null,
+   "dialogue": {
+    "active": false,
+    "choiceIndex": 0,
+    "choices": null,
+    "done": false,
+    "id": null,
+    "index": -1,
+    "npc": null,
+    "shown": 0,
+    "speaker": "",
+    "speakerId": "",
+    "text": ""
+   },
+   "enemies": [],
+   "flags": [
+    "cs.cs_arrival",
+    "cs.cs_intro",
+    "met_maren",
+    "visited.hg_01"
+   ],
+   "frame": 4641,
+   "gear": {
+    "focus": 1,
+    "greaves": 1,
+    "lantern": 1,
+    "mantle": 1
+   },
+   "hero": {
+    "aether": 100,
+    "dashing": false,
+    "dead": false,
+    "hp": 117,
+    "level": 1,
+    "maxHp": 117,
+    "points": 4,
+    "sliding": false,
+    "stats": {
+     "aetherRegen": 11.88,
+     "critChance": 0.02,
+     "critMult": 2,
+     "dashCd": 0.6900000000000001,
+     "dashCharges": 1,
+     "dropMult": 1.05,
+     "emberTrail": false,
+     "glimMult": 1,
+     "hurtBoost": false,
+     "kindle": false,
+     "lightRadius": 220,
+     "maxAether": 100,
+     "maxHp": 117,
+     "moveSpeed": 190.8,
+     "pierce": 0,
+     "prism": false,
+     "resist": 0,
+     "secondWind": false,
+     "shotDmg": 10.44,
+     "shotRange": 360,
+     "shotRate": 6.2,
+     "shotSpeed": 520,
+     "shots": 1,
+     "skillCost": 40,
+     "skillHeal": 0,
+     "spread": 0,
+     "t": {},
+     "thorns": 0,
+     "windstep": false
+    },
+    "tx": 17,
+    "ty": 15,
+    "x": 700,
+    "xp": 0,
+    "y": 620
+   },
+   "input": {
+    "context": "game",
+    "device": "kbm"
+   },
+   "kindlings": {
+    "cinder": false,
+    "glass": false,
+    "root": false
+   },
+   "manual": true,
+   "mode": "playing",
+   "projectiles": 0,
+   "pz": {
+    "beams": 0,
+    "blocks": [],
+    "braziers": [],
+    "gates": [
+     {
+      "open": false,
+      "x": 17,
+      "y": 1
+     },
+     {
+      "open": false,
+      "x": 18,
+      "y": 1
+     }
+    ],
+    "mirrors": [],
+    "player": [
+     17,
+     15
+    ],
+    "runes": [],
+    "signals": {},
+    "solved": false,
+    "switches": []
+   },
+   "quests": {
+    "q_dark_lantern": {
+     "n": 0,
+     "state": "active",
+     "step": 1
+    },
+    "q_root": {
+     "n": 0,
+     "state": "active",
+     "step": 0
+    }
+   },
+   "relics": {
+    "kindle": false,
+    "prism": false,
+    "windstep": false
+   },
+   "res": {
+    "core": 0,
+    "glass": 0,
+    "glim": 0,
+    "keys": {
+     "cinderforge": 0,
+     "glimmerdeep": 0,
+     "hearthglade": 0,
+     "hollow": 0,
+     "thornwood": 0
+    },
+    "ore": 0,
+    "resin": 0
+   },
+   "ring": {
+    "active": null,
+    "best": 0,
+    "wins": 0
+   },
+   "room": {
+    "cleared": true,
+    "id": "hg_01",
+    "sealed": false,
+    "solved": false,
+    "visit": 1
+   },
+   "scene": "play",
+   "telegraphs": 0,
+   "ui": {
+    "banner": null,
+    "bannerH": 0,
+    "editing": null,
+    "focused": null,
+    "held": [],
+    "modal": false,
+    "open": [
+     "hud"
+    ],
+    "pausing": false,
+    "toastY": [
+     -1,
+     -1
+    ],
+    "toasts": [
+     "New task: The Kindling of Root",
+     "Written in the journal: The Everwick"
+    ],
+    "top": "hud",
+    "widgets": []
+   }
+  }
+ }
+}

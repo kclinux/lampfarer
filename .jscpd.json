@@ -1,0 +1,9 @@
+{
+  "path": ["src", "tools", "tests"],
+  "minLines": 5,
+  "minTokens": 50,
+  "threshold": 3,
+  "reporters": ["console"],
+  "gitignore": true,
+  "ignore": ["**/node_modules/**", "tests/**/*.json"]
+}

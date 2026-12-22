@@ -1,0 +1,57 @@
+# The test gate on GitHub: every push and every pull request runs the same strict gate that README.md tells
+# developers to run (npm test -- --strict), on a fresh Ubuntu runner, and the run fails if any stage fails.
+#
+# Security, following GitHub's hardening advice for Actions:
+# - the job's token can only read the repository (permissions: contents: read), and no step is given a secret;
+# - the checkout does not keep that token in the repository's git settings (persist-credentials: false);
+# - each third-party action is pinned to a full commit id, which cannot be moved the way a tag can, with the
+#   release it came from in the comment beside it.
+name: Test gate
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+# A newer push to the same pull request stops the run it replaces. Runs on a branch are never stopped, so every
+# commit that lands keeps its own result.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  gate:
+    name: npm test -- --strict
+    # A fixed runner image rather than ubuntu-latest, so the image changes only when this line does.
+    runs-on: ubuntu-24.04
+    # The whole gate takes about nine minutes where it was measured; a run of thirty has hung.
+    timeout-minutes: 30
+    steps:
+      - name: Check out the commit
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      # The exact Node version the gate is measured on, read from .nvmrc, the one file that names it (setup-node's
+      # node-version-file input). "node-version: 22" would follow the newest 22.x, and package.json's "engines"
+      # (">=22") the newest Node of all.
+      # The npm cache holds downloaded packages only, keyed on package-lock.json; npm ci still installs from the
+      # lockfile and checks every package against its recorded hash.
+      - name: Set up Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      # The exact versions in package-lock.json. .npmrc turns install scripts off, so no package runs code here.
+      - name: Install the pinned development tools
+        run: npm ci
+
+      # The Chromium build that the pinned Playwright expects, with the system libraries it needs on Ubuntu.
+      - name: Install Chromium for the browser tests
+        run: npx playwright install --with-deps chromium
+
+      - name: Run the strict test gate
+        run: npm test -- --strict

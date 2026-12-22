@@ -1,0 +1,40 @@
+// Glimmerdeep 2: TEACH ice. One idea: on ice you slide until something stops you, and a
+// pillar is a place to stop. Reach the plate. Solution: docs/LEVELS.md, gd_02.
+export default {
+  id: 'gd_02',
+  name: 'The Skating Hall',
+  region: 'glimmerdeep',
+  w: 24,
+  h: 14,
+  layout: [
+    '###########..###########',
+    '#TTTTTTTTTTGGTTTTTTTTTT#',
+    '#TTTTTTTTTT.RTTTTTTTTTT#',
+    '#TiiiTiiiiTiiiiiiiiiiiT#',
+    '#TiiiiiiiiiiiiiTiiiiiiT#',
+    '#TiiiiiiiiiiiiiiiiiiiiT#',
+    '#TiiiiiiiiiiiiiiiiiiiiT#',
+    '#TiiiiiiiiiiiiiiiiiiiiT#',
+    '#TiiiiiiiiiiiiiiiiiPiiT#',
+    '#TiiiiiiiiiiiiTiiiiiiiT#',
+    '#TiiiiiiiiiiiiiiiiiiiiT#',
+    '#TTTT.TTTTTTTTTTTTTTT.T#',
+    '#.R........,,..........#',
+    '###########..###########',
+  ],
+  objects: [
+    { type: 'exit', x: 11, y: 13, w: 2, h: 1, to: 'gd_01', spawn: 'n' },
+    { type: 'exit', x: 11, y: 0, w: 2, h: 1, to: 'gd_03', spawn: 's' },
+    { type: 'sign', x: 22, y: 12, text: 'Mind the lake-ice. It carries you until something says stop.' },
+  ],
+  spawns: { default: [11, 12], s: [11, 12], n: [11, 2] },
+  props: { dark: 0.55, music: 'glimmerdeep', ambience: 'cave', weather: 'snow' },
+  puzzle: { kind: 'ice', goal: 'group:A', solvedFlag: 'gd_02.solved', relics: [] },
+  hints: [
+    'On ice you cannot stop until something stops you. Stepping onto stone stops you too.',
+    'Every slide ends against a pillar or on stone. Look for the pillar that lines you up with the plate.',
+    'Enter by the gap. Slide north, east, south, then east onto the plate.',
+  ],
+  onEnter: null,
+  map: [0, 5],
+};
